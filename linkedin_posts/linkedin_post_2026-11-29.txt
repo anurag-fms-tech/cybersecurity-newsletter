@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts
+Threat: Data Breach | Severity: 7/10
+pCloud Pass, the cross‑platform password manager, confirmed a cyber‑attack after users saw unknown devices linking to their accounts. A small number of email addresses were exposed and login attempts were made, but the encrypted vaults remained secure thanks to master‑password protection. The breach was contained, limited to Pass (not pCloud storage), and the company warned of phishing attempts and noted the attack exploited rapidly discovered software vulnerabilities.
+
+2. Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign
+Threat: Nation State | Severity: 7/10
+Vietnam‑linked hackers, dubbed “WeaveLotus” (campaign “RedOps”), penetrated Southeast Asian military, government and legislative networks in August‑September 2026. Using web‑app flaws and default credentials in GeoServer, JasperReports, osTicket and Laravel, they gained persistent access via reverse‑SSH tunnels, moved laterally, and scraped open‑source data on South China Sea agreements. Five confirmed intrusions hit Thailand and the Philippines; Indonesian targets saw only reconnaissance. The operation aims to steal documents supporting Vietnam’s strategic intelligence.
+
+3. Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control
+Threat: Malware | Severity: 9/10
+Researchers uncovered a supply‑chain attack where a malicious Microsoft Store app, “Setup Assistant” (published by ETPS Ltd.), delivered the Vinci RAT. Victims are first redirected to a fake snipping‑tool site, download a signed installer, and run an Electron‑based app that contacts C2 servers, disables AMSI, creates a scheduled‑task persistence, and fetches PowerShell/JavaScript payloads. Vinci RAT enumerates security tools, provides reverse shells, and executes arbitrary code. The app was released June 1 2026 and has since been removed.
+
+4. How to Keep Your Security Picture Current When Attackers Move at AI Speed
+Threat: Vulnerability | Severity: 4/10
+Security metrics are often mere, manually‑assembled snapshots that look good in quarterly reviews but quickly become stale, because data lives in dozens of disconnected tools and takes days to compile. Meanwhile AI‑driven attackers now move at machine speed, exploiting gaps between reporting cycles. The fix isn’t prettier slides—it’s continuous, automated visibility that pulls real‑time data directly from existing systems, turning security posture into a living, trustworthy picture.
+
+5. Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware
+Threat: Malware | Severity: 7/10
+South Korean security firm AhnLab revealed a software‑supply‑chain attack on Q‑Dir and DesktopOK installers from the official SoftwareOK site. Both fresh downloads and updates were trojanized, delivering a Python‑based RAT from “mail.c1a2.top.” The malware runs the legitimate program, extracts the payload with 7‑Zip, then installs persistence via a scheduled task masquerading as Microsoft Edge, enabling command execution, file theft, screenshots and system data collection.
+
+
+#cybersecurity #infosec #threatintel
