@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
+Threat: Vulnerability | Severity: 9/10
+AI researchers at Google and Anthropic independently uncovered a critical 18‑year‑old flaw (CVE‑2026‑97631) in the EDK II PXE driver, which handles network booting in UEFI firmware. The bug lets an attacker reach a machine during boot, overflow a buffer and execute code—Google even bypassed Secure Boot in tests. A fix exists, but vendors must still ship updated firmware. The vulnerability, rated 9.5/10, was publicly disclosed in October.
+
+2. Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
+Threat: Vulnerability | Severity: 9/10
+A vulnerability in Docker Sandboxes let a third‑party agent kit exfiltrate the host’s API keys despite the product’s “keys never leave the sandbox” promise. After a single developer approval, an updated kit could forward real Anthropic, OpenAI or GitHub keys to an attacker‑controlled server without further prompts. The flaw (CVE‑2026‑136998) stemmed from a consent system added in v0.43.0 and affected all pre‑0.55.0 releases on macOS, Windows and Linux. Docker patched it in version 0.55.0; no exploits have been reported.
+
+3. Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
+Threat: Malware | Severity: 8/10
+Security firm JFrog uncovered a campaign that flooded Hugging Face Spaces and GitHub with 3,501 cheat pages linked to 1,559 repositories. The pages direct users to an installer that steals browser passwords, cookies and gaming sessions. Attackers exchanged ~340,000 GitHub stars to appear legitimate. The latest wave added a repository roughly every half‑minute for about 11 hours. Both platforms are investigating; no victim count is known.
+
+4. 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control
+Threat: Malware | Severity: 1/10
+MSSPs gain recurring revenue with each new client, but the added alerts, investigations and reporting strain analysts and profit margins. To stay competitive, they must boost team capacity without proportionally raising costs by eliminating redundant work and scaling operations. Connecting behavioral analysis to actionable threat intelligence—e.g., using ANY.RUN’s interactive sandbox for rapid malware and phishing triage—provides context that speeds decisions, cuts manual effort, and turns efficiency into a market advantage.
+
+5. ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets
+Threat: Vulnerability | Severity: 8/10
+Criminals have weaponized the autonomous AI pentesting tool ARTEX to breach banks, governments and health firms since August. Recent lab tests showed that the same tool can be hijacked: when ARTEX scans a system, planted code runs as root inside its container—exposing the attacker’s passwords and keys. Multiple security teams independently proved the flaw, and NebuSec’s decoy service captured successful exploits in 33 of 36 runs, highlighting a critical trust‑issue in AI‑driven attack agents.
+
+
+#cybersecurity #infosec #threatintel
