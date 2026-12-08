@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack
+Threat: Vulnerability | Severity: 8/10
+HashiCorp halted new releases and warned users not to use automated upgrades of Terraform, Vault and other tools after its CI automation accounts were hijacked to run credential‑stealing code. Attackers pushed malicious branches to 12 GitHub repos, exfiltrating secrets before deleting the changes; none were merged. HashiCorp says no published releases appear compromised and is investigating the breach.
+
+2. WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
+Threat: Malware | Severity: 2/10
+Meta‑owned WhatsApp is rolling out “Scam Alert,” an optional, on‑device feature that warns users when a message from an unknown contact may be a scam. It pauses the chat, shows sender location and shared groups, and lets users block, report, or continue the conversation. The machine‑learning model runs locally, preserving end‑to‑end encryption. Initially available in English‑speaking regions, it will expand to more languages next year.
+
+3. CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
+Threat: Vulnerability | Severity: 9/10
+CISA added a critical Microsoft Exchange flaw (CVE‑2026‑145693, CVSS 9.3) to its Known Exploited Vulnerabilities list after confirming active attacks. The unauthenticated spoofing bug lets a crafted email execute script in Outlook Web Access, letting attackers read or send mail as the user. Microsoft’s emergency mitigation mirrors that for CVE‑2026‑42897 but doesn’t protect IE/Edge‑IE mode. Over 5,400 exposed Exchange servers remain vulnerable; agencies must apply mitigations by Dec 10, 2026.
+
+4. AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
+Threat: Data Breach | Severity: 9/10
+A threat actor used a human‑guided, LLM‑assisted workflow to breach three organizations—two insurers and a logistics firm—by exploiting a Spring Expression Language (SpEL) injection in the open‑source Apereo CAS SSO platform. Between Oct. 4‑9, 2026, the attacker rapidly reverse‑engineered CAS encryption, harvested credentials, and pursued lateral movement, hinting at initial‑access broker activity that could precede ransomware. The flaw, patched in September 2026, lacked a CVE ID, complicating detection.
+
+5. ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More
+Threat: Zero-Day | Severity: 9/10
+Microsoft confirmed active exploitation of a critical Exchange Server spoofing flaw (CVE‑2026‑145693, CVSS 9.3) that lets attackers run scripts via crafted emails. Researchers highlight the rapid AI adoption—median 27 tools per firm—and a flood of high‑severity bugs, from Erlang and Linux kernel to Chrome, Android, NVIDIA and Docker, many already exploited. Patch urgently, reassess trusted software, and improve alert triage.
+
+
+#cybersecurity #infosec #threatintel
