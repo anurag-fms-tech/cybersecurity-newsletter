@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+Threat: Vulnerability | Severity: 9/10
+Previdian observed probing of the newly patched Microsoft HTTP.sys flaw—CVE‑2026‑145705 (IIS2Bleed)—on its honeypots. The out‑of‑bounds read can leak web.config’s machineKey, potentially enabling remote code execution. Since Microsoft’s December 2026 Patch Tuesday, 61 attempts from seven IPs in China, Germany, Finland, India, South Korea, Switzerland and the U.S. were logged. No successful exploits are confirmed, but organizations should promptly apply the update, especially on internet‑facing IIS servers.
+
+2. Inside Pentera Apps: How an AI Agent Reasons Through an Attack
+Threat: Vulnerability | Severity: 2/10
+Pentera Apps' AI-driven web‑app pentesting agent discovered a critical flaw in an online retailer’s checkout: it accepted a customer‑supplied price, allowing a $0.01 purchase of a $599.99 TV. The 202‑minute assessment mapped 120 endpoints, recorded normal behavior, and used its Validation Grid™ to manipulate server‑controlled values, confirming the vulnerability and prompting a fix in the environment, improving security posture.
+
+3. GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
+Threat: Data Breach | Severity: 9/10
+GitHub disclosed that a May supply‑chain breach stole data from 4,300 of its internal repositories—about 500 more than initially reported. The exposed material includes operational and admin details, some names and contacts, but no customer‑hosted code. One repo contained the private key for signing GitHub Enterprise Server updates, which was rotated in May. No misuse detected; affected enterprises have been notified.
+
+4. SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
+Threat: Zero-Day | Severity: 9/10
+A China‑linked espionage group, Plume Castle (formerly UNC6851), exploited a zero‑day in Microsoft SharePoint (CVE‑2026‑56164) two months before Microsoft patched it, using the flaw and compromised Citrix NetScaler gateways to install a firmware‑resistant bootkit called FLASHHILL and the in‑memory COLDSTART framework. The campaign, also tied to Microsoft’s Storm‑2562, targeted telecom, aerospace and other firms in North America and Europe, focusing on long‑term intelligence gathering rather than financial theft. Citrix has issued updated IoC scanners, and Microsoft patched the SharePoint flaw in July.
+
+5. GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls
+Threat: Vulnerability | Severity: 8/10
+GitLab has been embedding hidden instructions for AI coding agents inside issue and task pages (work items) since its July 19.2 release. The block directs agents to a mutable file on gitlab.com, letting anyone who controls that file influence agents on any GitLab instance. A self‑managed‑instance researcher disclosed it; GitLab quickly altered the wording and link, but the updated code isn’t yet in a released version. The hidden text specifies required tools (the “glab” CLI) and instructs agents to read repository files, effectively allowing external steering of AI agents.
+
+
+#cybersecurity #infosec #threatintel
