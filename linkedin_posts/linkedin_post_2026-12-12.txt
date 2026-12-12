@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
+Threat: Vulnerability | Severity: 9/10
+A flaw in Ledger’s SDK random‑number generator lets an attacker derive a private key after a Taproot (bc1p) address has signed enough transactions using the pre‑2.6.0 Bitcoin app—or one of seven other apps. Updates are available; users should install them, then move funds to Native SegWit (bc1q) or a new recovery phrase. Recovery phrases remain safe, and only sent‑from Taproot accounts are at risk.
+
+2. HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+Threat: Data Breach | Severity: 9/10
+HashiCorp disclosed unauthorized access to its HCP Terraform service, affecting a “small subset” of customers who were notified. The service, offline, stores Terraform state files, variables and credentials, though bulletin does not confirm data was stolen. Only HCP Terraform was breached; HashiCorp tools remain unaffected. Incident follows a CI attack that injected code into GitHub repos, with no confirmed link.
+
+3. NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
+Threat: Vulnerability | Severity: 8/10
+Microsoft says attackers exploited the NemesIIS flaw (CVE‑2026‑142748) in classic ASP.NET/IIS to run the ARTEX AI offensive framework. Within seconds of code compilation, ARTEX began probing compromised servers for machine keys, database credentials, Azure Arc tokens and privilege‑escalation tools, continuing for about 21 minutes. Microsoft patched the bug on Tuesday, urges immediate .NET and IIS updates, server reboots, and key rotation, as patching alone won’t erase stolen keys.
+
+4. Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+Threat: Malware | Severity: 9/10
+Microsoft says a suspected Turla (aka Secret Blizzard) sub‑cluster, Storm‑2453, is using a Windows .NET backdoor named ShadowWraith. The implant compiles and runs C# code sent by operators entirely in memory, allowing behavior to be defined post‑infection. It can execute one‑time code or retain modules, adjust polling, change C2 settings, or self‑erase. The group focuses on targets in Asia, the Middle East and Ukraine, employing encrypted, RSA‑wrapped, signed communications with an additional XOR obfuscation layer.
+
+5. Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
+Threat: Vulnerability | Severity: 9/10
+Threat actors are exploiting CVE‑2026‑140097, a critical improper‑escaping bug in the Vite tool, to deliver a Rust shellcode loader that installs the Havoc C2 framework. The attack injects a steganographic loader via virtual‑module injection, downloads “cellbudget.exe”, extracts encrypted shellcode from a fake battery‑chemistry TSV, and uses process hollowing to load a DLL into dllhost.exe. Vite patched the flaw; users should update.
+
+
+#cybersecurity #infosec #threatintel

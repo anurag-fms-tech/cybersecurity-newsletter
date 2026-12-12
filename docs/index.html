@@ -7,67 +7,67 @@
 <body style="font-family:Arial">
 
 <h1>Cybersecurity Intelligence Brief</h1>
-<h3>11 December 2026</h3>
+<h3>12 December 2026</h3>
 
 
 <hr>
 
-<h2>Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers</h2>
+<h2>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</h2>
 
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 9/10<br>
 
-<p>Previdian observed probing of the newly patched Microsoft HTTP.sys flaw—CVE‑2026‑145705 (IIS2Bleed)—on its honeypots. The out‑of‑bounds read can leak web.config’s machineKey, potentially enabling remote code execution. Since Microsoft’s December 2026 Patch Tuesday, 61 attempts from seven IPs in China, Germany, Finland, India, South Korea, Switzerland and the U.S. were logged. No successful exploits are confirmed, but organizations should promptly apply the update, especially on internet‑facing IIS servers.</p>
+<p>A flaw in Ledger’s SDK random‑number generator lets an attacker derive a private key after a Taproot (bc1p) address has signed enough transactions using the pre‑2.6.0 Bitcoin app—or one of seven other apps. Updates are available; users should install them, then move funds to Native SegWit (bc1q) or a new recovery phrase. Recovery phrases remain safe, and only sent‑from Taproot accounts are at risk.</p>
 
-<a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">Read Full Article</a>
-
-
-<hr>
-
-<h2>Inside Pentera Apps: How an AI Agent Reasons Through an Attack</h2>
-
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 2/10<br>
-
-<p>Pentera Apps' AI-driven web‑app pentesting agent discovered a critical flaw in an online retailer’s checkout: it accepted a customer‑supplied price, allowing a $0.01 purchase of a $599.99 TV. The 202‑minute assessment mapped 120 endpoints, recorded normal behavior, and used its Validation Grid™ to manipulate server‑controlled values, confirming the vulnerability and prompting a fix in the environment, improving security posture.</p>
-
-<a href="https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html">Read Full Article</a>
+<a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html">Read Full Article</a>
 
 
 <hr>
 
-<h2>GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories</h2>
+<h2>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</h2>
 
 <b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 9/10<br>
 
-<p>GitHub disclosed that a May supply‑chain breach stole data from 4,300 of its internal repositories—about 500 more than initially reported. The exposed material includes operational and admin details, some names and contacts, but no customer‑hosted code. One repo contained the private key for signing GitHub Enterprise Server updates, which was rotated in May. No misuse detected; affected enterprises have been notified.</p>
+<p>HashiCorp disclosed unauthorized access to its HCP Terraform service, affecting a “small subset” of customers who were notified. The service, offline, stores Terraform state files, variables and credentials, though bulletin does not confirm data was stolen. Only HCP Terraform was breached; HashiCorp tools remain unaffected. Incident follows a CI attack that injected code into GitHub repos, with no confirmed link.</p>
 
-<a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">Read Full Article</a>
-
-
-<hr>
-
-<h2>SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit</h2>
-
-<b>Threat:</b> Zero-Day<br>
-<b>Severity:</b> 9/10<br>
-
-<p>A China‑linked espionage group, Plume Castle (formerly UNC6851), exploited a zero‑day in Microsoft SharePoint (CVE‑2026‑56164) two months before Microsoft patched it, using the flaw and compromised Citrix NetScaler gateways to install a firmware‑resistant bootkit called FLASHHILL and the in‑memory COLDSTART framework. The campaign, also tied to Microsoft’s Storm‑2562, targeted telecom, aerospace and other firms in North America and Europe, focusing on long‑term intelligence gathering rather than financial theft. Citrix has issued updated IoC scanners, and Microsoft patched the SharePoint flaw in July.</p>
-
-<a href="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html">Read Full Article</a>
+<a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">Read Full Article</a>
 
 
 <hr>
 
-<h2>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</h2>
+<h2>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</h2>
 
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 8/10<br>
 
-<p>GitLab has been embedding hidden instructions for AI coding agents inside issue and task pages (work items) since its July 19.2 release. The block directs agents to a mutable file on gitlab.com, letting anyone who controls that file influence agents on any GitLab instance. A self‑managed‑instance researcher disclosed it; GitLab quickly altered the wording and link, but the updated code isn’t yet in a released version. The hidden text specifies required tools (the “glab” CLI) and instructs agents to read repository files, effectively allowing external steering of AI agents.</p>
+<p>Microsoft says attackers exploited the NemesIIS flaw (CVE‑2026‑142748) in classic ASP.NET/IIS to run the ARTEX AI offensive framework. Within seconds of code compilation, ARTEX began probing compromised servers for machine keys, database credentials, Azure Arc tokens and privilege‑escalation tools, continuing for about 21 minutes. Microsoft patched the bug on Tuesday, urges immediate .NET and IIS updates, server reboots, and key rotation, as patching alone won’t erase stolen keys.</p>
 
-<a href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html">Read Full Article</a>
+<a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html">Read Full Article</a>
+
+
+<hr>
+
+<h2>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</h2>
+
+<b>Threat:</b> Malware<br>
+<b>Severity:</b> 9/10<br>
+
+<p>Microsoft says a suspected Turla (aka Secret Blizzard) sub‑cluster, Storm‑2453, is using a Windows .NET backdoor named ShadowWraith. The implant compiles and runs C# code sent by operators entirely in memory, allowing behavior to be defined post‑infection. It can execute one‑time code or retain modules, adjust polling, change C2 settings, or self‑erase. The group focuses on targets in Asia, the Middle East and Ukraine, employing encrypted, RSA‑wrapped, signed communications with an additional XOR obfuscation layer.</p>
+
+<a href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html">Read Full Article</a>
+
+
+<hr>
+
+<h2>Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data</h2>
+
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 9/10<br>
+
+<p>Threat actors are exploiting CVE‑2026‑140097, a critical improper‑escaping bug in the Vite tool, to deliver a Rust shellcode loader that installs the Havoc C2 framework. The attack injects a steganographic loader via virtual‑module injection, downloads “cellbudget.exe”, extracts encrypted shellcode from a fake battery‑chemistry TSV, and uses process hollowing to load a DLL into dllhost.exe. Vite patched the flaw; users should update.</p>
+
+<a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html">Read Full Article</a>
 
 
 <hr>
@@ -75,9 +75,9 @@
 <h2>Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</h2>
 
 <b>Threat:</b> Malware<br>
-<b>Severity:</b> 7/10<br>
+<b>Severity:</b> 9/10<br>
 
-<p>UK‑sanctioned crypto exchange Cryptomus, accused of funneling billions to Russian banks and evading AML rules, is launching its fifth rebrand as “Enigmoss.” After Oct 8 UK sanctions and a CAD $176 million Canadian fine, it adopted a botnet‑style system that can instantly swap storefronts and domains (e.g., enigmoss.com, rootpeek.com). Analysts note its $7 billion volume fell after KYC rules, but parallel service Heleket continues no‑KYC processing.</p>
+<p>Cryptomus, a crypto exchange sanctioned by the UK for funneling billions to Russian banks, is undergoing its fifth rebrand, now called “Enigmoss.” After October 8 UK sanctions and a CAD $176 million Canadian AML fine, the platform adopted a botnet‑style infrastructure that instantly swaps storefronts and registers dozens of new domains. It continues to process illicit, no‑KYC payments despite legal challenges.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Read Full Article</a>
 
@@ -87,9 +87,9 @@
 <h2>Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</h2>
 
 <b>Threat:</b> Zero-Day<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 9/10<br>
 
-<p>Microsoft’s latest Patch Tuesday fixed over 1,300 flaws—105 rated “critical”—making it the second‑largest update ever. It also warned that a critical, unpatched XSS bug in Outlook Web Access (CVE‑2026‑145693) is being exploited to read or send mail from vulnerable Exchange servers, with temporary mitigations causing calendar‑related side effects. An Azure API Management flaw (CVE‑2026‑139934) and the “iisbleed” IIS issue were also patched.</p>
+<p>Microsoft’s latest Patch Tuesday delivered fixes for 1,326 vulnerabilities—105 rated “critical”—including a new Outlook Web Access XSS bug (CVE‑2026‑145693) that lets attackers read or send mail from compromised Exchange servers. A temporary mitigation was re‑enabled but has side effects, and Exchange 2016/2019 remain unpatched. An Azure API Management flaw (CVE‑2026‑139934) with a 9.8 CVSS score was also fixed, prompting credential rotation.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Read Full Article</a>
 
@@ -98,10 +98,10 @@
 
 <h2>Lawmakers Probe Data Security at ID Verification Firms</h2>
 
-<b>Threat:</b> Vulnerability<br>
+<b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 6/10<br>
 
-<p>U.S. lawmakers are probing ID‑verification firms after a breach at IDScan.net exposed digital scans of 153 million driver’s licenses. A bipartisan letter to IDScan.net, Clear Secure, Intellicheck, ID.me and Persona demanded details on data‑security, sharing and retention practices. A study of kiosk vendors found most lack public image‑handling policies, leaving decisions to customers. The breach fueled a darknet “Nexus” service selling scans of high‑profile officials, prompting an FBI investigation and calls for zero‑trust architectures and limited data retention.</p>
+<p>Lawmakers in both chambers are probing the data‑security and privacy practices of top ID‑verification firms after IDScan.net’s breach exposed digital scans of more than 153 million U.S. and Canadian driver’s licenses. A study of kiosk vendors found most lack public image‑handling policies, leaving retention decisions to customers. A bipartisan letter urged firms to adopt zero‑trust architecture, limit data collection, and improve retention controls. The breach fed the darknet “Nexus” service, prompting an FBI investigation; IDScan.net’s default settings retain all records in its cloud.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Read Full Article</a>
 
@@ -111,9 +111,9 @@
 <h2>CTO of ‘RansomwareHelp’ Indicted for Wire Fraud</h2>
 
 <b>Threat:</b> Ransomware<br>
-<b>Severity:</b> 6/10<br>
+<b>Severity:</b> 7/10<br>
 
-<p>Florida‑based ransomwarehelp.com co‑founder and CTO Juan Ricardo Palacio Escobar was indicted on wire‑fraud charges after an FBI sting revealed his firm didn’t develop “advanced cryptographic tools” but simply bought decryption keys from attackers and overcharged victims. The agency posed as both a ransomware victim and a fake ransomware gang, exposing Palacio’s scheme of inflating fees—sometimes by hundreds of thousands of dollars—while promising 100 % data recovery.</p>
+<p>Florida‑based RansomwareHelp’s chief technology officer and co‑founder, Juan Ricardo Palacio Escobar, was indicted for wire fraud after an FBI sting revealed the firm didn’t develop its own decryption tools. Instead, it paid ransomware gangs for keys, then billed victims far above the cost, even fabricating diagnostic fees. The company’s false claims of 99% recovery and 28‑year expertise were exposed as a fraud.</p>
 
 <a href="https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/">Read Full Article</a>
 
@@ -125,16 +125,52 @@
 <b>Threat:</b> Malware<br>
 <b>Severity:</b> 8/10<br>
 
-<p>A vulnerability in Optimizely’s experimentation platform let attackers inject malicious JavaScript into 178 major sites—including BBC, CNN, Equifax, Ledger and Zoom—within a 24‑hour window on Nov. 16, 2026. The code delivered a multi‑purpose malware kit that stole payment data, cookies, screenshots and hijacked cryptocurrency addresses, and deployed “DarkSword/Coruna” zero‑click exploits against outdated iOS devices. Optimizely confirmed the breach, patched the flaw, removed the payload and reset affected accounts, noting the incident underscores how trusted third‑party scripts can become a supply‑chain attack vector.</p>
+<p>A vulnerability in Optimizely’s experimentation platform let attackers inject malicious JavaScript into 178 high‑traffic sites—including BBC, CNN, Equifax, Ledger and Zoom—within a 24‑hour window on Nov. 16, 2026. The code delivered a multi‑purpose malware kit that stole payment data, cookies, screenshots and hijacked cryptocurrency addresses, and also deployed zero‑click iOS exploit kits (“DarkSword,” “Coruna”). Optimizely reported the breach, patched the flaw, removed the payload and reset credentials, but the incident underscores how trusted third‑party scripts can turn into supply‑chain attacks when sites lack strict content‑source controls.</p>
 
 <a href="https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/">Read Full Article</a>
 
 
 <hr>
 
+<h2>International Police Take Down Chaos Ransomware, Arrest 4</h2>
+
+<b>Threat:</b> Ransomware<br>
+<b>Severity:</b> 8/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4">Read Full Article</a>
+
+
+<hr>
+
+<h2>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</h2>
+
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 9/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys">Read Full Article</a>
+
+
+<hr>
+
+<h2>GitHub Tightens Security For Development Workflows, But Threats Persist</h2>
+
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 6/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist">Read Full Article</a>
+
+
+<hr>
+
 <h2>Researchers Trick Offensive AI Agents Into Playing Video Games</h2>
 
-<b>Threat:</b> Malware<br>
+<b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 2/10<br>
 
 <p>Summary unavailable</p>
@@ -156,38 +192,14 @@
 
 <hr>
 
-<h2>Sharing Isn't Caring: Break One System, Chill a Whole Industry</h2>
+<h2>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 2/10<br>
 
-<p>Summary unavailable</p>
+<p>GitHub’s bug‑bounty program exploded in 2026, paying $967,280—up from $756k in 2025—and receiving 4,100 reports, more than double last year’s volume. Researchers leveraged AI to uncover flaws, prompting GitHub to tighten validation rules. Highlights include a record $100,000 payout to Wiz for a critical RCE (CVE‑2026‑3854) and a revamped VIP program with rewards up to $30,000.</p>
 
-<a href="https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk">Read Full Article</a>
-
-
-<hr>
-
-<h2>Emperador Ransomware Attack Spills From One Company to Another</h2>
-
-<b>Threat:</b> Ransomware<br>
-<b>Severity:</b> 8/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another">Read Full Article</a>
-
-
-<hr>
-
-<h2>Glucose Monitor Bugs Could Open Door to Fatal Overdoses</h2>
-
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 10/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses">Read Full Article</a>
+<a href="https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/">Read Full Article</a>
 
 
 <hr>
@@ -195,9 +207,9 @@
 <h2>In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban</h2>
 
 <b>Threat:</b> Nation State<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 9/10<br>
 
-<p>Singapore’s Changi Airport reported a breach leaking passport data of 1.7 million travelers. ChristianDatingForFree.com was hacked, exposing 3.8 million user records. The US House passed the Connected Vehicle Security Act, banning Chinese‑linked connected cars from 2027. The UK unveiled a National Cyber Action Plan with ransomware reporting and funding. Agencies disclosed breaches, including API flaws in six nations’ visa systems and the LawfulRAT macOS trojan.</p>
+<p>Singapore’s Changi Airport disclosed a cloud intrusion stealing passport data of 1.7 million travelers. A hack of ChristianDatingForFree.com exposed 3.8 million users. The US House passed a ban on China‑linked connected cars. The UK unveiled a cyber action plan. UNHCR, the US State Department, Roche, and six nations’ visa APIs were breached; LawfulRAT macOS RAT emerged and US Cyber Command networks were infiltrated.</p>
 
 <a href="https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/">Read Full Article</a>
 
@@ -207,9 +219,9 @@
 <h2>Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?</h2>
 
 <b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 2/10<br>
+<b>Severity:</b> 5/10<br>
 
-<p>Boards must shift focus from pure prevention to resilience, asking how long critical operations can survive a breach and how quickly they can be restored. Map hidden dependencies, simulate failures, and regularly test recovery plans. Verify remote hires and contractor identities to curb insider threats. Invest thoughtfully in risk‑management, retiring legacy systems, and understanding AI risks to ensure business continuity.</p>
+<p>Boards must go beyond spending on prevention and ask how long critical systems can stay down, how quickly they can be restored, and what the business impact would be. Mapping hidden dependencies, simulating failures, and enforcing strict identity checks—especially for remote hires—build resilience. Smart, measured investment, not fear‑driven spending, ensures recovery plans actually work across all functions and continuously test readiness.</p>
 
 <a href="https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/">Read Full Article</a>
 
@@ -219,9 +231,9 @@
 <h2>IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 6/10<br>
+<b>Severity:</b> 4/10<br>
 
-<p>IBM announced a dual‑track quantum strategy: investing over $10 billion to build powerful quantum computers and expanding its post‑quantum cybersecurity services. It expects its quantum business to reach $5 billion by 2030 and eventually generate $30 billion in annual revenue. With AI‑found cryptographic weaknesses and an NSA call to accelerate migration, IBM is bundling quantum‑resistant protections, consulting and cloud roadmap to help enterprises replace vulnerable RSA/ECC encryption.</p>
+<p>IBM announced a push into post‑quantum security as AI and quantum advances threaten current cryptography. The firm expects its quantum business to hit $30 bn in annual revenue within ten years, with a $5 bn quantum book by 2030. IBM offers quantum‑resistant hardware, software and consulting, urging firms to inventory and upgrade encryption after recent NSA and AI‑driven warnings.</p>
 
 <a href="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/">Read Full Article</a>
 
@@ -231,23 +243,11 @@
 <h2>GitHub Confirms Customer Data Stolen in May Cyberattack</h2>
 
 <b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 9/10<br>
 
-<p>GitHub disclosed that the TeamPCP hacking group stole roughly 4,300 private internal repositories—about 500 more than first reported—after a supply‑chain attack on a Visual Studio Code extension on May 18. The breach exposed limited customer names, contacts and account‑management data, but no customer‑hosted code. GitHub notified affected enterprises, halted deployments for eight hours, rotated credentials and signing keys, and is tightening extension controls and token monitoring.</p>
+<p>GitHub disclosed that the TeamPCP group stole roughly 4,300 private internal repositories—a 500‑repo increase over earlier estimates—after a supply‑chain attack on a VS Code extension on May 18. The breach exposed limited customer data (names, contacts, account‑management details) but no hosted customer code. GitHub halted deployments for eight hours, rotated compromised keys, and is tightening extension controls, token monitoring, and workflow audit protections.</p>
 
 <a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/">Read Full Article</a>
-
-
-<hr>
-
-<h2>Authorities Dismantle Chaos Ransomware Infrastructure</h2>
-
-<b>Threat:</b> Ransomware<br>
-<b>Severity:</b> 2/10<br>
-
-<p>German police and Ukrainian authorities dismantled Chaos ransomware’s infrastructure, seizing four servers, nine domains, about €20 k and $370 k in cash, and arresting four members. Active since Feb 2025, Chaos—formed by ex‑BlackSuit/Royal operators—offers ransomware‑as‑a‑service, uses IT‑support impersonation and double‑extortion, and is linked to Iranian APT MuddyWater. The gang hit over 670 victims, demanding >$500 M and causing $370 M damage.</p>
-
-<a href="https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/">Read Full Article</a>
 
 
 <hr>
@@ -257,7 +257,7 @@
 <b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 8/10<br>
 
-<p>Nelsoft’s servicing platform for EdFinancial and the Oklahoma Student Loan Authority suffered a breach that exposed personal data of 2.5 million borrowers. Between June 1 and July 22 2022, unauthorized actors accessed names, addresses, emails, phone numbers and Social Security numbers—though financial details remained safe. The breach was discovered on Aug 17 2022, prompting Nelnet to secure systems, involve forensic experts and notify affected loan holders.</p>
+<p>A breach at Nelnet Servicing, the platform used by EdFinancial and the Oklahoma Student Loan Authority, exposed personal data of 2.5 million loan borrowers. Discovered on August 17, 2022, the incident accessed names, addresses, emails, phone numbers and Social Security numbers—though financial details remained safe. Nelnet’s cybersecurity team sealed the system and engaged forensic experts, notifying affected users via letters in July‑August 2022.</p>
 
 <a href="https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/">Read Full Article</a>
 
@@ -269,7 +269,7 @@
 <b>Threat:</b> Malware<br>
 <b>Severity:</b> 8/10<br>
 
-<p>Researchers identified a watering‑hole campaign likely run by China‑based APT TA423 (Red Ladon) that distributed the JavaScript reconnaissance tool ScanBox. Targeting Australian domestic firms and offshore energy companies in the South China Sea, the group used fake Australian news links from April to mid‑June 2022. ScanBox gathers data via browsers without installing malware, and TA423 is linked to China’s Hainan‑province MSS.</p>
+<p>Researchers identified a watering‑hole campaign, likely run by China‑based APT TA423 (Red Ladon), that deployed the ScanBox JavaScript reconnaissance framework. Targeting Australian entities and offshore energy firms in the South China Sea, the attackers used fake Australian news links from April to mid‑June 2022. ScanBox enables covert data collection without installing malware, and the group is linked to China’s Ministry of State Security.</p>
 
 <a href="https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/">Read Full Article</a>
 
@@ -279,9 +279,9 @@
 <h2>Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms</h2>
 
 <b>Threat:</b> Ransomware<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 9/10<br>
 
-<p>A phishing operation dubbed “0ktapus” spoofed Okta’s multi‑factor authentication pages, compromising 9,931 accounts across more than 130 companies—including Twilio and Cloudflare. Attackers first targeted telecom firms to harvest phone numbers, then sent SMS links to fake Okta login screens, harvesting credentials and MFA codes. The campaign affected 114 U.S. firms and victims in 68 other countries, and its full scope remains unknown.</p>
+<p>A Group‑IB investigation linked a massive “0ktapus” phishing campaign to the theft of Okta credentials and MFA codes from 9,931 accounts across more than 130 organizations, including Twilio and Cloudflare. Attackers first compromised telecom firms to harvest phone numbers, then sent SMS‑based links to fake Okta login pages. So far, 114 U.S. companies and victims in 68 other countries have been affected, and the full scope remains unclear.</p>
 
 <a href="https://threatpost.com/0ktapus-victimize-130-firms/180487/">Read Full Article</a>
 
@@ -293,7 +293,7 @@
 <b>Threat:</b> Ransomware<br>
 <b>Severity:</b> 8/10<br>
 
-<p>Lockbit dominated July’s ransomware scene, logging 62 attacks—10 more than June and twice the combined total of the next two gangs. Hiveleaks (27 attacks) and BlackBasta (24 attacks) surged, up 440% and 50% since June, respectively. Overall ransomware campaigns hit 198, a 47% rise from May but still below the spring peak of ~300. Both newcomers trace back to the fragmented Conti group, suggesting further growth ahead.</p>
+<p>LockBit remains the most active ransomware gang, delivering 62 attacks in July—double the combined total of the next two groups. Hiveleaks (27 attacks) and BlackBasta (24 attacks) surged 440% and 50% since June, both linked to the fragmented Conti operation. Overall ransomware campaigns rose 47% to 198 in July, hinting at continued growth into August.</p>
 
 <a href="https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/">Read Full Article</a>
 
@@ -305,19 +305,31 @@
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 8/10<br>
 
-<p>Over 80,000 Hikvision surveillance cameras worldwide remain unpatched against CVE‑2021‑36260, a critical 11‑month‑old command‑injection flaw rated 9.8/10 by NIST. Despite its severity, the vulnerability persists, with hackers trading exploits and credentials on Russian dark‑web forums. Industry‑wide IoT challenges—default credentials, manual updates, and poor forensics—exacerbate the risk, leaving organizations exposed to state‑linked threat actors.</p>
+<p>Over 80,000 Hikvision surveillance cameras worldwide remain unpatched against the critical CVE‑2021‑36260 command‑injection flaw discovered last fall, despite its 9.8‑rating severity. The vulnerability, linked to default credentials and poor update mechanisms, has attracted Russian‑forum hackers and could be exploited by Chinese and Russian APT groups. Industry‑wide IoT security shortcomings—not just user laziness—keep these devices exposed.</p>
 
 <a href="https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/">Read Full Article</a>
 
 
 <hr>
 
-<h2>Stealing Cryptocurrency Using Look-Alike Addresses</h2>
+<h2>Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean</h2>
 
 <b>Threat:</b> Malware<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 1/10<br>
 
-<p>A new crypto scam exploits users’ reliance on copied wallet addresses. Attackers generate fraudulent addresses that share the same first and last characters as a victim’s frequently used accounts, then send a “worthless” transaction from the fake address so it appears in the victim’s history. When the victim later copies the address to pay, they may mistakenly send funds to the scammer, a loss that’s irreversible in cryptocurrency.</p>
+<p>A recent cybersecurity report resurfaced the infamous signing‑key flaw where the key generation relied on the single digit “4” as its random component. This weak randomness made the private key trivially predictable, exposing signed software and firmware to spoofing and supply‑chain attacks. Experts warn that any system still using such poorly generated keys should rotate them immediately and adopt true cryptographic RNGs.</p>
+
+<a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html">Read Full Article</a>
+
+
+<hr>
+
+<h2>Stealing Cryptocurrency Using Look-Alike Addresses</h2>
+
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 7/10<br>
+
+<p>Scammers are exploiting cryptocurrency’s irreversible nature by fabricating look‑alike addresses that mimic the first and last characters of wallets a victim has previously paid. They send a zero‑value transaction from the fake address so it appears in the victim’s history. When the victim copies the address to resend funds, they inadvertently send money to the attacker, a new, hard‑to‑detect scam.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html">Read Full Article</a>
 
@@ -327,9 +339,9 @@
 <h2>Character.ai Wants to Sell Its Personal Data</h2>
 
 <b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 7/10<br>
+<b>Severity:</b> 8/10<br>
 
-<p>Character.ai, now in bankruptcy, plans to sell millions of its AI chat transcripts, treating the data as a valuable asset. A coalition of U.S. state attorneys general has filed a lawsuit to block the sale, citing privacy concerns. This marks another high‑profile case where personal data becomes a contested asset in bankruptcy proceedings.</p>
+<p>Character.ai, now in Chapter 11 bankruptcy, seeks to sell millions of its AI chat transcripts as assets. A coalition of U.S. state attorneys general has filed a lawsuit to block the sale, citing privacy concerns. This case underscores how personal data is increasingly treated as valuable property in bankruptcy, raising legal and regulatory questions about data ownership and protection.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html">Read Full Article</a>
 
@@ -339,9 +351,9 @@
 <h2>AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 9/10<br>
 
-<p>AI tools have recently cracked two cryptographic algorithms in a single week, accelerating the long‑standing cat‑and‑mouse game of cryptanalysis. Experts say this isn’t a crisis—cryptographers already design schemes expecting faster attacks and massive safety margins (e.g., “longer than the universe”). The AI breakthroughs simply push the field to develop and roll out stronger protocols more quickly.</p>
+<p>AI tools have recently cracked two cryptographic algorithms in a single week, speeding up cryptanalysis but not endangering everyday security. Cryptographers routinely design schemes assuming faster computers and smarter attacks, using astronomical safety margins (“longer than the universe”). A “break” merely signals theoretical progress, prompting faster development of stronger algorithms. The field must now accelerate deployment of these improved defenses.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html">Read Full Article</a>
 
@@ -351,83 +363,83 @@
 <h2>What Apple Knows About Its Users</h2>
 
 <b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 7/10<br>
+<b>Severity:</b> 6/10<br>
 
-<p>Researchers claim macOS runs hidden daemons that continuously compile a detailed personal graph—linking contacts, calendar events, photos, messages, mail, location, Screen Time, and other behavioral signals—into a local, queryable store accessed by on‑device large language models. Apple provides little documentation, but the data reportedly never leaves the Mac, raising privacy concerns about unseen profiling mechanisms for users and developers.</p>
+<p>Apple’s macOS includes hidden daemons that continuously construct a detailed “graph” of a user’s personal network—linking contacts, calendar events, photos, messages, mail, location, Screen Time and other behavioral signals. This data is stored locally in a queryable database that on‑device large language models can access. The mechanism is poorly documented, but Apple claims the information never leaves the computer.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html">Read Full Article</a>
 
 
 <hr>
 
-<h2>Privacy Violations in LLMs</h2>
+<h2>AI-powered cyberattacks can be disrupted by Tetris, Breakout</h2>
 
-<b>Threat:</b> Data Breach<br>
+<b>Threat:</b> Malware<br>
 <b>Severity:</b> 7/10<br>
-
-<p>Researchers sent ~2 million prompts containing unique URLs and canary‑token credentials to popular LLM services over five months (July‑Nov 2026). Monitoring the outputs revealed that many providers leaked or reused the embedded secrets, exposing prompt theft, data breaches, and systematic privacy failures. The study highlights widespread inadequacies in LLMs’ handling of confidential user data and raises concerns for enterprises relying on AI for sensitive tasks.</p>
-
-<a href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html">Read Full Article</a>
-
-
-<hr>
-
-<h2>Telecom is a Production System: Closing the Enterprise Security Blind Spot</h2>
-
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 3/10<br>
 
 <p>Summary unavailable</p>
 
-<a href="https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/">Read Full Article</a>
+<a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/">Read Full Article</a>
 
 
 <hr>
 
-<h2>GitHub says hackers breached 4,300 internal repos in May incident</h2>
+<h2>Mobile Apps Are on the Front Line of Financial Cybercrime</h2>
+
+<b>Threat:</b> Malware<br>
+<b>Severity:</b> 8/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/">Read Full Article</a>
+
+
+<hr>
+
+<h2>Ryanair data breach at payment provider impacts 500,000 passengers</h2>
 
 <b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 8/10<br>
 
 <p>Summary unavailable</p>
 
-<a href="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/">Read Full Article</a>
+<a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/">Read Full Article</a>
 
 
 <hr>
 
-<h2>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</h2>
+<h2>Logitech Harmony cloud outage leaves TV remotes unusable for days</h2>
 
-<b>Threat:</b> Zero-Day<br>
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 2/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/">Read Full Article</a>
+
+
+<hr>
+
+<h2>Czech government shuts down IT systems to contain cyberattack</h2>
+
+<b>Threat:</b> Nation State<br>
 <b>Severity:</b> 9/10<br>
 
 <p>Summary unavailable</p>
 
-<a href="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/">Read Full Article</a>
+<a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/">Read Full Article</a>
 
 
 <hr>
 
-<h2>Microsoft confirms Windows Hello issues after December updates</h2>
+<h2>NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon "Green", (Fri, Dec 11th)</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 6/10<br>
+<b>Severity:</b> 8/10<br>
 
-<p>Summary unavailable</p>
+<p>SANS Institute's Information Security Center (ISC) is promoting its branded merchandise, encouraging readers to view the available swag and purchase SANS ISC gear. This brief announcement serves as a marketing push for the organization's apparel and accessories.</p>
 
-<a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/">Read Full Article</a>
-
-
-<hr>
-
-<h2>Hackers reportedly breach US Cyber Command, target Pentagon</h2>
-
-<b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 10/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/">Read Full Article</a>
+<a href="https://isc.sans.edu/diary/rss/33616">Read Full Article</a>
 
 
 <hr>
@@ -437,7 +449,7 @@
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 1/10<br>
 
-<p>A 12‑year‑old Netgear router flaw (CVE‑2024‑12847, CVSS 9.8) first disclosed in 2013 is still being exploited in 2026 to install Monero miners, highlighting that many home routers remain unpatched. Recent “Operation WrtHug” compromised ~50,000 end‑of‑life ASUS routers by chaining multiple known CVEs, underscoring the need to apply firmware updates, disable unused remote‑access features, and retire obsolete hardware.</p>
+<p>SANS Institute’s Information Security Curriculum (ISC) is promoting its new line of branded merchandise, encouraging members and followers to check out the available swag. The message highlights a range of gear—such as apparel, accessories, and other items—designed for cybersecurity professionals, and invites interested parties to purchase directly through the SANS ISC store.</p>
 
 <a href="https://isc.sans.edu/diary/rss/33604">Read Full Article</a>
 
@@ -449,7 +461,7 @@
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 1/10<br>
 
-<p>Dr. Johannes Ullrich will retire as Director of the Internet Storm Center on 31 December 2026. A new ISC handler uses today’s diary entry to thank Ullrich, recalling a 2017 SEC503 class in Singapore and the mentor’s advice to keep PhD research “not too applied.” The note reflects on Ullrich’s blend of practical defense work and scholarly insight, which shaped the handler’s own career and the ISC diaries.</p>
+<p>SANS Institute is promoting its new line of branded merchandise, urging the cybersecurity community to check out and purchase its official gear. The campaign highlights a range of items—from apparel and accessories to tech tools—designed to showcase SANS affiliation and support ongoing education initiatives. The push aims to boost brand visibility while offering members tangible ways to display their commitment to security excellence.</p>
 
 <a href="https://isc.sans.edu/diary/rss/33608">Read Full Article</a>
 
@@ -458,10 +470,10 @@
 
 <h2>ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)</h2>
 
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 2/10<br>
+<b>Threat:</b> Malware<br>
+<b>Severity:</b> 1/10<br>
 
-<p>I’m happy to help, but I need the text of the cybersecurity news you’d like summarized. Could you please provide the article or key details?</p>
+<p>SANS Institute’s Information Security Community (ISC) has launched a new line of branded merchandise, inviting members and the broader security community to purchase items such as apparel, accessories, and gear featuring the SANS logo. The promotion aims to boost visibility for the organization, foster community pride, and provide supporters with high‑quality, cybersecurity‑themed swag.</p>
 
 <a href="https://isc.sans.edu/diary/rss/33606">Read Full Article</a>
 
@@ -471,23 +483,47 @@
 <h2>NemesiIIS Malware Upload, (Thu, Dec 10th)</h2>
 
 <b>Threat:</b> Malware<br>
-<b>Severity:</b> 7/10<br>
+<b>Severity:</b> 8/10<br>
 
-<p>Researchers at SANS detected a new malware upload on their honeypot originating from IP 143.246.211.95, a French data‑center. The attacker first probed the vulnerable system with a “whoami” query, then delivered a PowerShell‑based payload that downloads a file (VMware.exe) from 64.204.80.111. The malware includes VMware detection, didn’t execute in quick tests, and is currently flagged by only 11 antivirus vendors.</p>
+<p>Summary unavailable</p>
 
 <a href="https://isc.sans.edu/diary/rss/33602">Read Full Article</a>
 
 
 <hr>
 
-<h2>NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)</h2>
+<h2>Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers</h2>
 
-<b>Threat:</b> Vulnerability<br>
+<b>Threat:</b> Data Breach<br>
+<b>Severity:</b> 8/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://cybersecuritynews.com/ryanair-confirms-data-breach/">Read Full Article</a>
+
+
+<hr>
+
+<h2>Deloitte Confirms Data Breach Exposing US Employee Payroll Records</h2>
+
+<b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 7/10<br>
 
-<p>Microsoft issued an out‑of‑band IIS update (CVE‑2026‑105519) after confirming active exploitation. The new “IIS2BLEED”‑like flaw follows the earlier NemesIIS issue, prompting a “yellow” alert. Sensors see steady scanning—≈400 sources/hour, generating thousands of hits—mostly from fresh or long‑compromised infrastructure. No worm‑like surge is evident yet, but attackers are probing vulnerable servers with crafted HTTP requests to harvest system details.</p>
+<p>Summary unavailable</p>
 
-<a href="https://isc.sans.edu/diary/rss/33600">Read Full Article</a>
+<a href="https://cybersecuritynews.com/deloitte-confirms-data-breach/">Read Full Article</a>
+
+
+<hr>
+
+<h2>PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications</h2>
+
+<b>Threat:</b> Malware<br>
+<b>Severity:</b> 9/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://cybersecuritynews.com/phantompulse-rat/">Read Full Article</a>
 
 
 <hr>
@@ -506,47 +542,11 @@
 
 <h2>Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates</h2>
 
-<b>Threat:</b> Malware<br>
+<b>Threat:</b> Nation State<br>
 <b>Severity:</b> 9/10<br>
 
 <p>Summary unavailable</p>
 
 <a href="https://cybersecuritynews.com/powerful-spyware/">Read Full Article</a>
-
-
-<hr>
-
-<h2>CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations</h2>
-
-<b>Threat:</b> Nation State<br>
-<b>Severity:</b> 8/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://cybersecuritynews.com/artex-ai/">Read Full Article</a>
-
-
-<hr>
-
-<h2>pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks</h2>
-
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 9/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://cybersecuritynews.com/pgadmin-4/">Read Full Article</a>
-
-
-<hr>
-
-<h2>Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access</h2>
-
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 10/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/">Read Full Article</a>
 
 </body></html>
