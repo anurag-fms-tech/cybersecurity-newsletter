@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200
+Threat: Nation State | Severity: 4/10
+A China‑linked espionage group, tracked as StormBamboo (aka Bronze Highland/Daggerfly/Evasive Panda), leveraged the August 2026 Nepal‑Tibet floods to spear‑phish Tibetan, Nepalese and international NGOs. Using a compromised Bagmati government account, they sent 200+ urgent‑help emails with malicious links to Indian sites. The links delivered a TAR.GZ containing a DLL dropper (HEADACHE/Roxwrapper) that fetched the Sliver backdoor from a Tibetan‑monastery domain, indicating tool sharing with other Chinese APT groups.
+
+2. Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
+Threat: Vulnerability | Severity: 9/10
+Ledger disclosed a vulnerability in its hardware wallets that lets an attacker recover a private key after enough Taproot transactions are signed with the Bitcoin app version <2.6.0 (and seven other apps). Updates fix the flawed randomness SDK; users should install them and then transfer funds to addresses. Recovery phrases remain safe, but some Taproot wallets appear to have been emptied.
+
+3. HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+Threat: Data Breach | Severity: 8/10
+HashiCorp confirmed that unauthorized actors accessed its HCP Terraform (formerly Terraform Cloud) service, affecting a “small subset” of customers whose data may include state files, variables and credentials. The service has been offline since Wednesday while security is hardened. No impact was reported for self‑managed HashiCorp tools. The breach follows a separate CI‑system attack that injected secret‑stealing code into several GitHub repos, though no malicious code reached released branches.
+
+4. NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
+Threat: Vulnerability | Severity: 8/10
+Microsoft reported that attackers exploited the NemesIIS (CVE‑2026‑142748) flaw in classic ASP.NET IIS servers, using the ARTEX AI‑driven offensive framework to hunt for machine keys, database credentials and other secrets. After code compiled, the first command ran within a second and the search continued for 21 minutes. Microsoft patched the vulnerability on Tuesday, urged immediate updates and key rotation, and warned that patching alone won’t erase access gained with stolen keys.
+
+5. Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+Threat: Malware | Severity: 9/10
+Microsoft says the Russia‑linked Turla (aka Secret Blizzard) espionage group uses a Windows .NET backdoor called ShadowWraith. The implant compiles and runs C# code sent by operators in memory, allowing dynamic behavior after infection. Operators (tracked as Storm‑2453) can execute one‑off code or persist modules, adjust polling, change servers, or erase the implant. The group targets Asia, the Middle East and Ukraine, using encrypted, RSA‑wrapped communications and layered obfuscation.
+
+
+#cybersecurity #infosec #threatintel
