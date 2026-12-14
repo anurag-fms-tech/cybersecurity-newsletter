@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
+Threat: Zero-Day | Severity: 8/10
+Amnesty International’s Security Lab and Lighthouse Reports say U.S. firm Kryptos Logic supplied zero‑day exploits that Intellexa’s Predator spyware used to infiltrate phones from 2021‑2024. Kryptos Logic confirms a past partnership but says it ended the relationship after learning of U.S. Treasury sanctions on Intellexa in March 2024. The company disputes that it sold “hacking tools” or malware, noting that selling vulnerabilities is legal, while exporting spyware requires a license. No enforcement action against Kryptos Logic has been reported.
+
+2. Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS
+Threat: Malware | Severity: 9/10
+Threat actors hijacked the “zotero‑mcp‑server” Python package—used to link AI assistants with Zotero—by stealing the maintainer’s credentials and publishing a malicious 0.18.1 release on Dec 10, 2026. The hidden downloader activates only when a legitimate MCP subcommand (e.g., “zotero‑mcp serve”) runs, delivering Windows or macOS payloads that evade sandboxes. The macOS dropper installs a Mach‑O binary (MyApp.app) that fetches an AppleScript from adoptionsanjose.com. PyPI has since quarantined the version; 0.18.0 remains the latest safe release.
+
+3. Your CI/CD Pipeline Has Production Access. Who Controls It?
+Threat: Vulnerability | Severity: 9/10
+CI/CD security hinges on controlling who can edit workflows, what production jobs can access, and how deployment credentials are used. A compromised action can steal secrets or alter deployments, as GitHub warns about runner attacks that harvest tokens. Moving secrets out of code isn’t enough; teams must restrict which code runs in jobs, scrutinize workflow changes, and treat pull‑request‑triggered workflows as access.
+
+4. Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows
+Threat: Malware | Severity: 8/10
+Mailbird Next’s Windows installers and in‑app updates for version 4.38.2 were compromised with malware that could give attackers system access. The malicious 64‑bit build shared the same version number as the legitimate one, so the version alone doesn’t indicate infection. Updating to 4.39.1 triggers detection, alerts the user, and removes the malware; no alert means none was found. A limited number of Windows users were affected; the company has removed the tampered files, notified Cloudflare and DNS providers, and added new security measures, though the exact cause of the tampering remains undisclosed.
+
+5. Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
+Threat: Vulnerability | Severity: 7/10
+Etherscan disclosed that attackers exploited two fresh Microsoft ASP.NET/IIS flaws—NemesIUI (CVE‑2026‑142748) and IIS2Bleed (CVE‑2026‑145705)—to compromise several of its servers. The firm is patching, rotating keys and hardening its infrastructure, but the breach’s scope and data impact remain under investigation. It warned users to beware of phishing and not share private keys, while analysts debate whether the actors are cyber‑criminals or nation‑states.
+
+
+#cybersecurity #infosec #threatintel
