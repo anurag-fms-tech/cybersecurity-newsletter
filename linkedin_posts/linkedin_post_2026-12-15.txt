@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+Threat: Data Breach | Severity: 9/10
+Cybersecurity researchers uncovered a supply‑chain attack on the open‑source “bex‑co/bex” repo, using compromised GitHub Actions workflows to exfiltrate production credentials and Kubernetes secrets via public build logs—without any outbound network traffic. Malicious commits, pushed directly to main by the maintainer’s identity, altered CI scripts and the log redactor, printing encoded secrets. A third attempt to push secret‑dumping workflows via a GitHub App failed. This highlights risks of trusting CI pipelines and the limits of GitHub’s secret‑masking.
+
+2. Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC
+Threat: Vulnerability | Severity: 9/10
+Researchers uncovered a hidden nonce pattern in signatures from unknown software, allowing them to derive 678 Bitcoin Taproot private keys controlling ~102.8 BTC. The flaw, violating BIP‑340 nonce rules, was found after analyzing 310 million signatures; Ledger later patched a related vulnerability but did not link it to these keys. The study recovered over 410 k keys, mostly empty, and is on arXiv.
+
+3. Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
+Threat: Vulnerability | Severity: 7/10
+Apple’s iOS 27.3 update re‑introduces a bug that leaks a device’s real IP address via WebTransport when iCloud Private Relay is active—a regression of the issue fixed in iOS 26.6.1 and macOS 26.6.2. Researchers Talal Haj Bakry and Tommy Mysk say the change in WebKit revives the leak, undermining Private Relay’s privacy protections despite other new iOS features.
+
+4. 2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027
+Threat: Zero-Day | Severity: 8/10
+By Q4 2026, EvilTokens and Forg365 together made up 38.8 % of phishing detections in ANY.RUN’s data, while loaders overtook infostealers, accounting for 41.5 % of malware‑type detections. New entrants like EvilTokens, Kali365 and Forg365 highlight the need for behavior‑based analysis beyond static URL checks. SOCs should prioritize post‑alert investigation—e.g., checking for unauthorized Microsoft 365 access—and expand detection coverage for 2027.
+
+5. Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+Threat: Zero-Day | Severity: 9/10
+
+
+
+#cybersecurity #infosec #threatintel
