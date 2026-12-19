@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+Threat: Malware | Severity: 9/10
+Elastic Security Labs identified a Rust‑based backdoor, SUOMIRAT, delivered via WordPress sites using ClickFix lures and KongTuke traffic system. The malware is an Embarcadero loader DLL that decrypts and maps a Rust agent, sideloads through mozglue.dll, manipulates browser profiles, establishes C2, and installs a watchdog. New capabilities include worming, persistence management, and Node.js monitoring of NodeSnake and Interlock RAT, linked to Hive0163.
+
+2. Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
+Threat: Vulnerability | Severity: 9/10
+Mitel said threat actors are actively exploiting eight flaws in its MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) products, prompting an urgent release of a hardening script and patches for the affected versions. The attacks—identified by Lupovis—use command‑injection, SQL‑injection and hard‑coded credentials (e.g., CVE‑2026‑146888, 146859, 155111, 155112, 146857, 146879) to harvest domain data. Mitel also patched numerous non‑exploited bugs and urges customers to apply updates and additional hardening measures immediately.
+
+3. Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+Threat: Vulnerability | Severity: 10/10
+A critical vulnerability in LiteLLM’s proxy lets any caller with a valid virtual key take full admin control and read secret credentials, including AI provider keys and the master key. The flaw—rated 9.9 and 9.8—exploits mismatched request‑body handling and unsafe log parsing, allowing key extraction, environment‑variable exposure, and creation of admin users. Fixes are included in releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1.
+
+4. Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors
+Threat: Nation State | Severity: 9/10
+A suspected Iranian espionage campaign used counterfeit Atlantic Council and CBS News sites to deliver macOS and Windows backdoors, targeting think‑tank fellows, former officials and experts. The sites lure victims with a fake Cloudflare check, prompting a Terminal command that installs “RandApp,” a .NET‑based macOS launcher (DotNetAgent) and a separate C++ Windows DLL (umpdc.dll). Both backdoors communicate with C2 servers for commands, file download and upload. The operation, first seen in July 2026, mimics routine meeting‑booking processes.
+
+5. How to Prove Your AI Guardrails Stop Real Attacks
+Threat: Malware | Severity: 2/10
+Security teams routinely test firewalls, EDR and email gateways, but AI guardrails are often left unvalidated—simply turned on and assumed safe. Traditional QA, model‑only safety checks, and static red‑team scripts miss real‑world prompt‑injection, jailbreak and exploitation attacks that can leak data or disable MFA. OWASP’s 2026 LLM Top 10 flags prompt injection as #1 and excessive agency as #3. Effective AI security now requires continuous, attacker‑style testing of the guardrail, system prompt and tool permissions, fixing gaps, and re‑validation—mirroring the control‑validation process used for conventional security controls.
+
+
+#cybersecurity #infosec #threatintel
