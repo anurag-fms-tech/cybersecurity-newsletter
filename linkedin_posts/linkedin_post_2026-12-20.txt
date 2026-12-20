@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+Threat: Vulnerability | Severity: 10/10
+A Linux kernel race condition (CVE‑2026‑98432) in TCP connection handling allows a use‑after‑free exploit via a single ordinary IPv4 TCP connection, even when Multipath TCP is disabled. The bug, present since kernel 4.4, lets a timed retransmission cause one core to read freed IP‑option data, potentially granting root access. A fix has existed since October, but many unpatched systems remain vulnerable.
+
+2. Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+Threat: Malware | Severity: 9/10
+Meta is adding an optional “Interests” feature to its Muse AI agent, letting the bot share users’ conversation‑derived hobbies and shopping preferences with Facebook and Instagram for more personalized content and ads. Users can edit, limit or disable the sharing. The rollout arrives amid reports of five counterfeit Muse apps on Apple’s store that stole Facebook credentials, now removed.
+
+3. Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+Threat: Vulnerability | Severity: 7/10
+CISA added two high‑severity flaws in Acronis Backup plugin for cPanel/WHM to its Known Exploited Vulnerabilities catalog after reports of active exploitation. Both CVE‑2026‑152070 and CVE‑2026‑152079 (CVSS 8.8) allow local privilege escalation via improper authorization and command injection. They affect Linux builds before 1.9.3.1039 and are patched in 1.9.3 HF5/HF6. Agencies are urged to apply fixes by Jan 1 2027.
+
+4. New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+Threat: Malware | Severity: 9/10
+Elastic Security Labs reported a new Rust‑based backdoor, SUOMIRAT, being distributed via ClickFix social‑engineering lures on compromised WordPress sites and the KongTuke traffic‑distribution system. Delivered as a malicious loader DLL that sideloads a signed Embarcadero binary, it maps a Rust agent into memory, manipulates browser profiles, establishes C2, and adds persistence, worming, and Node.js monitoring targeting NodeSnake and Interlock RAT implants. The campaign is tracked as REF1732.
+
+5. Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
+Threat: Vulnerability | Severity: 9/10
+Mitel confirmed that threat actors are exploiting eight vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) products, including four command‑injection CVEs, an SQL‑injection flaw and hard‑coded credentials. The attacks target audio, web and video conferencing, harvesting domain credentials via web‑shells hidden in uploaded conference files. Mitel has released patches, a hardening script, and urges customers to upgrade and apply the new safeguards immediately.
+
+
+#cybersecurity #infosec #threatintel
