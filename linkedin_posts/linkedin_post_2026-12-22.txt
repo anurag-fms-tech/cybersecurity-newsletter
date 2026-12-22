@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
+Threat: Zero-Day | Severity: 9/10
+Apple released iOS 27.3.1, iPadOS 27.3.1, macOS Golden Gate 27.3.1 and Safari 27.3.1, fixing three critical flaws. CVE‑2026‑145459 (CVSS 7.0) in MobileBackup allowed arbitrary code execution via a crafted SQLite backup; Apple limited folder access after reports of sophisticated, targeted exploitation. CVE‑2026‑145443 (CVSS 6.5) in WebKit could leak a user’s IP despite Private Relay, now patched. CVE‑2026‑114015 (CVSS 8.1) in BoringSSL’s certificate validation was corrected to stop privileged‑network traffic interception.
+
+2. Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
+Threat: Malware | Severity: 8/10
+Microsoft disclosed a campaign, Storm‑3429, that compromised Ivanti service principals and Entra ID app integrations since Dec 19, 2026. Attackers used stolen Microsoft Graph credentials for reconnaissance, mailbox searches and persistence. Ivanti shut down its ITSM service, VPN, BIDS and anonymous access, notifying affected customers. The tool ARTEX linked exposed passwords and API keys, but no zero‑day was found. Ivanti urges credential rotation.
+
+3. ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants
+Threat: Data Breach | Severity: 9/10
+Marketing automation platform Click (formerly ClickDimensions) took its service offline after Huntress reported a threat actor abusing customer application secrets across 18 Microsoft 365 or Google Workspace tenants. Attackers used stolen secrets to impersonate service principals, obtaining tokens for Dataverse, Azure Resource Manager and Microsoft Graph, and added new secrets. Click urges customers to review sign‑in activity, secure app‑owner accounts and enable MFA.
+
+4. Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365
+Threat: Data Breach | Severity: 8/10
+Ivanti halted its cloud‑hosted IT Service Management (ITSM) platform after attackers stole a database of integration credentials that customers had supplied. The stolen secrets were used in limited Microsoft 365 sign‑ins, observed by partner Nomios UK, but only accessed resources the applications were already permitted. Ivanti warned a few customers might be affected, suspended the service without a restoration timeline, and previously curtailed VPN and other services during containment.
+
+5. ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member
+Threat: Nation State | Severity: 2/10
+Dutch prosecutors revealed that 24‑year‑old hacker Pepijn van der Stap allegedly tried to hire a hitman to kill Google threat‑intel researcher Austin Larsen and former ShinyHunters member “Adel E.” Van der Stap promised payment, shared target details and claimed the murder orders were “not seriously intended.” He denies the charges; the case ties into broader ShinyHunters data‑breach investigations.
+
+
+#cybersecurity #infosec #threatintel
