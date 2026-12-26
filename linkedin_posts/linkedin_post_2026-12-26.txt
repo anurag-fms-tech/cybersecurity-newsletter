@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+Threat: Data Breach | Severity: 8/10
+Australian fashion retailer Supré says a WebRTC‑based skimmer stole credit‑card data from more than 32,000 shoppers between 10 Nov and 24 Dec 2026. Security firms Ohey and Sansec attribute the attack to the KghRtc (QuickFetch) group, which injects malicious code via compromised third‑party scripts and CDN widgets. The skimmer has been removed, reflecting a wider surge of attacks on e‑commerce and ticketing sites.
+
+2. INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+Threat: Malware | Severity: 8/10
+Operation HAECHI‑VII, a five‑month INTERPOL‑led effort across 48 jurisdictions (July‑Nov 2026), identified 5,760 suspects and seized roughly $142 million—$132 M in government‑backed currency, $8 M in crypto, and $2 M in physical assets. Authorities blocked 163,000 bank accounts, froze 50 crypto wallets, and dismantled scams (phishing, romance, sextortion, BEC, e‑commerce, gambling‑linked money laundering). Funding came from Korea’s police, Meta, and Uppsala Security.
+
+3. Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+Threat: Vulnerability | Severity: 6/10
+Censys researchers uncovered a large‑scale campaign that hijacked an Indonesian university’s OPNsense firewall (IP 103.69.197.43/44) to scan and exploit WordPress sites. Over 351 k sites were probed for vulnerable Contact Form 7, Forminator and File Manager plugins, installing a web shell (“Alfa Team”) for persistent access. Six sites across five organisations were compromised; the toolkit, featuring AI‑assisted code, referenced 14 2026‑year vulnerabilities and left over 1 k public attacker files.
+
+4. Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+Threat: Vulnerability | Severity: 9/10
+Coinbase disclosed that attackers exploited a bug in its deposit‑processing system on Dec 24, stealing a “small amount” of corporate cash. The flaw has been patched; no customer funds or system access were compromised. On‑chain analysis flagged $85‑86 million in withdrawals, swapped into ether and DAI, though Coinbase has not confirmed a link between bug and those transactions and is pursuing perpetrators.
+
+5. Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
+Threat: Vulnerability | Severity: 9/10
+Adminer 6.3.4 patches a critical remote‑code‑execution flaw that let unauthenticated users execute code via the login page’s PostgreSQL connection logic. The bug, rated 9.8/10, stems from a NUL‑byte injection that bypasses password checks and abuses PDO’s OpenSSL engine loading. The official Docker image (still tagged 6.3.2) was vulnerable; updating alone isn’t enough for Docker users. No public exploits have been seen yet.
+
+
+#cybersecurity #infosec #threatintel
