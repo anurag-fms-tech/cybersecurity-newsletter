@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
+Threat: Data Breach | Severity: 8/10
+Italian payments group Nexi disclosed an unauthorized breach discovered on Dec 10, 2026. Attackers accessed a limited set of customer data, stealing transaction details, card numbers, and in a few cases CVV and contact information – about 42,000 transactions (0.0001% of its volume). Nexi says authentication prevents fraud, has notified regulators, customers and payment schemes, and has boosted anti‑fraud monitoring and containment measures.
+
+2. WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+Threat: Data Breach | Severity: 8/10
+Australian fashion retailer Supré says a WebRTC‑based skimmer stole credit‑card data from over 32,000 shoppers between 10 Nov and 24 Dec 2026. The malware, linked to the KghRtc (QuickFetch) threat actor, hijacked third‑party scripts on the checkout page and exfiltrated encrypted card details via a TURN relay, bypassing normal web logs. Similar skimmer campaigns are targeting e‑commerce, ticketing and other online services through compromised CDN and widget scripts.
+
+3. INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+Threat: Malware | Severity: 8/10
+Operation HAECHI‑VII, a five‑month INTERPOL‑led crackdown (July‑Nov 2026) across 48 jurisdictions, identified 5,760 suspects and seized roughly $142 million in assets—$132 m in fiat, $8 m in crypto, $2 m in property. Authorities blocked 163,000 bank accounts, froze 50 crypto wallets, and dismantled scams ranging from voice‑phishing to BEC, e‑commerce and online gambling fraud. Funding came from Korea’s police, Meta, and Uppsala Security.
+
+4. Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+Threat: Vulnerability | Severity: 7/10
+Researchers uncovered a large‑scale campaign that hijacked an Indonesian university’s OPNsense firewall (IP 103.69.197.43/44) to scan and exploit vulnerable WordPress plugins. Over 351 k sites were probed, targeting Contact Form 7, Forminator and File Manager plugins. The attacker deployed a web shell (“Alfa Team”) for persistent access, reporting compromises via Telegram. Six sites across five organizations were successfully compromised; the toolkit shows AI‑assisted code and references 14 2026‑year vulnerabilities.
+
+5. Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+Threat: Vulnerability | Severity: 8/10
+Coinbase disclosed that a bug in its deposit‑processing system was exploited on Christmas Day, allowing attackers to siphon a “small amount” of the exchange’s corporate cash. The flaw has been patched; no customer funds or system access were compromised. On‑chain monitors later reported roughly $85‑$86 million moved from Coinbase wallets into USDC, ETH and DAI, though Coinbase has not confirmed a link between the bug and those withdrawals.
+
+
+#cybersecurity #infosec #threatintel
