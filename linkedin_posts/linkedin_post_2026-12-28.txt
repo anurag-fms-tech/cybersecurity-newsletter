@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups
+Threat: Vulnerability | Severity: 9/10
+A researcher (musicurgy) discovered a vulnerability (CVSS 9.8) in Cacti 1.2.0‑1.2.31 that lets an attacker create an admin account when nginx forwards requests to PHP‑FPM without verifying the file exists. The exploit works via a URL that bypasses Cacti’s login check. No fix has been released; work‑arounds include enabling file checks, setting cgi.fix_pathinfo=0, or using patched packages. Proof‑of‑concept code public.
+
+2. Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+Threat: Data Breach | Severity: 8/10
+Mistral AI disclosed that an attacker accessed a set of Vibe sandboxes on Nov 3‑4, compromising workspaces where its Vibe assistant runs coding and office tasks. Affected sandboxes could have held customers’ GitHub source code, uploaded files, and session history. Mistral contained the breach within hours, revoked system credentials, shut down the sandboxes, and urged users to rotate stored secrets. No advisory has been published.
+
+3. Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+Threat: Vulnerability | Severity: 10/10
+Apache ActiveMQ Classic has a critical remote‑code‑execution flaw (CVE‑2026‑149118) affecting versions 5.14.0‑5.19.12 and 6.0.0‑6.4.0 when a WebSocket or WSS connector is enabled and reachable. An attacker can send a crafted connection request that loads attacker‑controlled configuration, executing code with broker privileges. Fixed in 5.19.13 and 6.4.1; disabling the connector or restricting access mitigates until patched.
+
+4. Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public
+Threat: Vulnerability | Severity: 8/10
+Researchers released Halo2Shell, an exploit chain that runs code on HaloPSA servers by abusing an unsafe /api/tickets SQL lookup to create an admin API app and execute wkhtmltoimage, achieving SYSTEM privileges. The vendor took hosted instances offline to patch the flaw; no attacks were seen. Users are advised to block affected endpoints or shut down the server until a fix is available.
+
+5. Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks
+Threat: Vulnerability | Severity: 9/10
+Vim’s terminal version had a critical vulnerability (CVE‑2026‑160591, CVSS 8.5) where a crafted text file could execute OS commands via modeline abuse, bypassing the ‘modelinestrict’ setting. The flaw affected all pre‑9.2.1608 Unix‑like builds; the GUI version was safe. Patch 9.2.1608 blocks the exploit, rejecting key‑code injections from modelines and sandbox files. Users should upgrade immediately and verify their distribution’s Vim configuration.
+
+
+#cybersecurity #infosec #threatintel

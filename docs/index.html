@@ -7,77 +7,77 @@
 <body style="font-family:Arial">
 
 <h1>Cybersecurity Intelligence Brief</h1>
-<h3>27 December 2026</h3>
+<h3>28 December 2026</h3>
 
 
 <hr>
 
-<h2>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</h2>
+<h2>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</h2>
+
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 9/10<br>
+
+<p>A researcher (musicurgy) discovered a vulnerability (CVSS 9.8) in Cacti 1.2.0‑1.2.31 that lets an attacker create an admin account when nginx forwards requests to PHP‑FPM without verifying the file exists. The exploit works via a URL that bypasses Cacti’s login check. No fix has been released; work‑arounds include enabling file checks, setting cgi.fix_pathinfo=0, or using patched packages. Proof‑of‑concept code public.</p>
+
+<a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">Read Full Article</a>
+
+
+<hr>
+
+<h2>Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</h2>
 
 <b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 8/10<br>
 
-<p>Italian payments group Nexi disclosed an unauthorized breach discovered on Dec 10, 2026. Attackers accessed a limited set of customer data, stealing transaction details, card numbers, and in a few cases CVV and contact information – about 42,000 transactions (0.0001% of its volume). Nexi says authentication prevents fraud, has notified regulators, customers and payment schemes, and has boosted anti‑fraud monitoring and containment measures.</p>
+<p>Mistral AI disclosed that an attacker accessed a set of Vibe sandboxes on Nov 3‑4, compromising workspaces where its Vibe assistant runs coding and office tasks. Affected sandboxes could have held customers’ GitHub source code, uploaded files, and session history. Mistral contained the breach within hours, revoked system credentials, shut down the sandboxes, and urged users to rotate stored secrets. No advisory has been published.</p>
 
-<a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html">Read Full Article</a>
-
-
-<hr>
-
-<h2>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</h2>
-
-<b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 8/10<br>
-
-<p>Australian fashion retailer Supré says a WebRTC‑based skimmer stole credit‑card data from over 32,000 shoppers between 10 Nov and 24 Dec 2026. The malware, linked to the KghRtc (QuickFetch) threat actor, hijacked third‑party scripts on the checkout page and exfiltrated encrypted card details via a TURN relay, bypassing normal web logs. Similar skimmer campaigns are targeting e‑commerce, ticketing and other online services through compromised CDN and widget scripts.</p>
-
-<a href="https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html">Read Full Article</a>
+<a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Read Full Article</a>
 
 
 <hr>
 
-<h2>INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</h2>
-
-<b>Threat:</b> Malware<br>
-<b>Severity:</b> 8/10<br>
-
-<p>Operation HAECHI‑VII, a five‑month INTERPOL‑led crackdown (July‑Nov 2026) across 48 jurisdictions, identified 5,760 suspects and seized roughly $142 million in assets—$132 m in fiat, $8 m in crypto, $2 m in property. Authorities blocked 163,000 bank accounts, froze 50 crypto wallets, and dismantled scams ranging from voice‑phishing to BEC, e‑commerce and online gambling fraud. Funding came from Korea’s police, Meta, and Uppsala Security.</p>
-
-<a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">Read Full Article</a>
-
-
-<hr>
-
-<h2>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</h2>
+<h2>Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 7/10<br>
+<b>Severity:</b> 10/10<br>
 
-<p>Researchers uncovered a large‑scale campaign that hijacked an Indonesian university’s OPNsense firewall (IP 103.69.197.43/44) to scan and exploit vulnerable WordPress plugins. Over 351 k sites were probed, targeting Contact Form 7, Forminator and File Manager plugins. The attacker deployed a web shell (“Alfa Team”) for persistent access, reporting compromises via Telegram. Six sites across five organizations were successfully compromised; the toolkit shows AI‑assisted code and references 14 2026‑year vulnerabilities.</p>
+<p>Apache ActiveMQ Classic has a critical remote‑code‑execution flaw (CVE‑2026‑149118) affecting versions 5.14.0‑5.19.12 and 6.0.0‑6.4.0 when a WebSocket or WSS connector is enabled and reachable. An attacker can send a crafted connection request that loads attacker‑controlled configuration, executing code with broker privileges. Fixed in 5.19.13 and 6.4.1; disabling the connector or restricting access mitigates until patched.</p>
 
-<a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html">Read Full Article</a>
+<a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">Read Full Article</a>
 
 
 <hr>
 
-<h2>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</h2>
+<h2>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</h2>
 
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 8/10<br>
 
-<p>Coinbase disclosed that a bug in its deposit‑processing system was exploited on Christmas Day, allowing attackers to siphon a “small amount” of the exchange’s corporate cash. The flaw has been patched; no customer funds or system access were compromised. On‑chain monitors later reported roughly $85‑$86 million moved from Coinbase wallets into USDC, ETH and DAI, though Coinbase has not confirmed a link between the bug and those withdrawals.</p>
+<p>Researchers released Halo2Shell, an exploit chain that runs code on HaloPSA servers by abusing an unsafe /api/tickets SQL lookup to create an admin API app and execute wkhtmltoimage, achieving SYSTEM privileges. The vendor took hosted instances offline to patch the flaw; no attacks were seen. Users are advised to block affected endpoints or shut down the server until a fix is available.</p>
 
-<a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">Read Full Article</a>
+<a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">Read Full Article</a>
+
+
+<hr>
+
+<h2>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</h2>
+
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 9/10<br>
+
+<p>Vim’s terminal version had a critical vulnerability (CVE‑2026‑160591, CVSS 8.5) where a crafted text file could execute OS commands via modeline abuse, bypassing the ‘modelinestrict’ setting. The flaw affected all pre‑9.2.1608 Unix‑like builds; the GUI version was safe. Patch 9.2.1608 blocks the exploit, rejecting key‑code injections from modelines and sandbox files. Users should upgrade immediately and verify their distribution’s Vim configuration.</p>
+
+<a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html">Read Full Article</a>
 
 
 <hr>
 
 <h2>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</h2>
 
-<b>Threat:</b> Ransomware<br>
+<b>Threat:</b> Nation State<br>
 <b>Severity:</b> 2/10<br>
 
-<p>The U.S. Department of Justice unsealed an indictment charging French nationals Adel Zohair El Mainy and Raphael Lenoir—founders of BreachForums and key players in the ShinyHunters extortion gang—with stealing data from over 60 companies and running ransomware‑extortion schemes. Both remain detained in France. In a related Dutch case, alleged ShinyHunters leader Pepijn van der Stap faces murder‑for‑hire charges for plotting the killings of a French suspect and a Google security researcher.</p>
+<p>The U.S. Department of Justice unsealed an indictment against French nationals Adel Zohair El Mainy and Raphael Lenoir, alleged founders of the ShinyHunters data‑theft and extortion gang, who remain in French custody after their June 2025 arrest. In a separate Dutch case, alleged gang leader Pepijn van der Stap faces murder‑for‑hire charges for plotting to kill one of the French suspects and a Google security researcher. ShinyHunters, active since 2020, has claimed hundreds of breaches and evolved into a decentralized network that recruited affiliates and absorbed rival groups.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">Read Full Article</a>
 
@@ -87,9 +87,9 @@
 <h2>AI Attack Tools are Making Margin Calls on Tech Debt</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 7/10<br>
 
-<p>AI‑driven attack kits like ARTEX are flooding firms and agencies with breaches. The tool, released on GitHub in July 2026, automates vulnerability hunting, credential spraying, and supply‑chain probing using LLM‑powered agents, requiring little skill. Though the original code was removed, dozens of forked copies spread. Experts warn cheap automation erodes the “man‑hour” barrier, exploiting tech‑debt and making attribution harder.</p>
+<p>AI‑driven attack platforms like ARTEX are fueling a wave of breaches and outages in corporate America and U.S. government agencies. By automating vulnerability discovery, credential harvesting, and lateral movement, they let low‑skill actors exploit existing misconfigurations and tech debt. Although the original code was removed, dozens of forked tools persist, making attribution harder and amplifying the threat.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">Read Full Article</a>
 
@@ -99,9 +99,9 @@
 <h2>Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</h2>
 
 <b>Threat:</b> Malware<br>
-<b>Severity:</b> 9/10<br>
+<b>Severity:</b> 8/10<br>
 
-<p>Cryptomus—a cryptocurrency exchange tied to Russian banks and sanctioned by the UK in October 2023—has rebranded again, this time as “Enigmoss,” and deployed a botnet‑style system that can instantly swap storefronts if domains are seized. The platform, previously known as Xeltox, Certa Payments, and Heleket, processed over $7 billion since 2022, evaded AML rules, and faced a CAD $176 million Canadian fine for sanctions‑evasion and illicit‑payment facilitation. It now operates via dozens of newly registered domains pointing to a single server in Poland.</p>
+<p>UK sanctions hit Cryptomus, a crypto exchange used to launder billions for Russian banks, forcing a fifth rebirth as “Enigmoss.” The platform uses a botnet‑style system that can swap storefronts and domains when seized. Previously fined CAD $176 million in Canada for AML breaches and Iran‑linked payments, it processed over $7 billion since 2022, skirts KYC, and registers dozens of new domains to evade regulators.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Read Full Article</a>
 
@@ -111,9 +111,9 @@
 <h2>Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</h2>
 
 <b>Threat:</b> Zero-Day<br>
-<b>Severity:</b> 9/10<br>
+<b>Severity:</b> 10/10<br>
 
-<p>Microsoft's Patch Tuesday released updates for 1,300 vulnerabilities, including 105 critical flaws that allow execution. An XSS bug in Outlook Web Access (CVE‑2026‑145693) is being exploited to read or send email from Exchange servers. Microsoft re‑enabled a mitigation for an Exchange zero‑day, leaving Exchange 2016/2019 vulnerable. An Azure API Management flaw (CVE‑2026‑139934) with a 9.8 CVSS was fixed, requiring rotation.</p>
+<p>Microsoft’s Patch Tuesday fixed 1,326 vulnerabilities, including 105 critical bugs. An unpatched XSS flaw in Outlook Web Access (CVE‑2026‑145693) is being exploited to read or send mail, with only a mitigation re‑enabled for Exchange 2016/2019. Azure API Management (CVE‑2026‑139934) was also patched after abuse. Experts say analysis inflates patch counts, projecting 12‑15 k CVEs in 2027, while SANS flags the “iisbleed” IIS secret‑leak issue.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Read Full Article</a>
 
@@ -123,9 +123,9 @@
 <h2>Lawmakers Probe Data Security at ID Verification Firms</h2>
 
 <b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 6/10<br>
+<b>Severity:</b> 5/10<br>
 
-<p>Lawmakers in both chambers are probing ID‑verification firms after the IDScan.net breach exposed digital scans of over 153 million U.S. and Canadian driver’s licenses. A study of kiosk vendors found most lack publicly disclosed image‑handling policies, leaving decisions to customers. A bipartisan letter urged companies to adopt zero‑trust, limit data retention, and curb sharing. The breach fed the darknet “Nexus” service, prompting an FBI investigation and revealing IDScan.net’s default practice of retaining all records in its cloud.</p>
+<p>Congressional committees are probing ID‑verification firms after IDScan.net exposed digital scans of 153 million US and Canadian driver’s licenses. A study found many kiosk vendors hide image‑handling policies, leaving retention decisions to customers. Bipartisan letters to IDScan.net, Clear Secure, Intellicheck, ID.me and Persona demanded zero‑trust safeguards. The breach fed the darknet “Nexus” service, prompting an FBI probe; IDScan.net’s default cloud retains all records.</p>
 
 <a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Read Full Article</a>
 
@@ -134,8 +134,8 @@
 
 <h2>The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting</h2>
 
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 1/10<br>
+<b>Threat:</b> Malware<br>
+<b>Severity:</b> 2/10<br>
 
 <p>Summary unavailable</p>
 
@@ -147,7 +147,7 @@
 <h2>As AI Finds More Flaws, Insurers Debate the Breach Risk</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 5/10<br>
+<b>Severity:</b> 6/10<br>
 
 <p>Summary unavailable</p>
 
@@ -158,8 +158,8 @@
 
 <h2>F5 Bets Agent Intent Will Become a Critical Security Control</h2>
 
-<b>Threat:</b> Malware<br>
-<b>Severity:</b> 3/10<br>
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 2/10<br>
 
 <p>Summary unavailable</p>
 
@@ -183,7 +183,7 @@
 <h2>Healthcare Gets New AI-Focused Playbooks</h2>
 
 <b>Threat:</b> Malware<br>
-<b>Severity:</b> 1/10<br>
+<b>Severity:</b> 3/10<br>
 
 <p>Summary unavailable</p>
 
@@ -192,10 +192,34 @@
 
 <hr>
 
+<h2>PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks</h2>
+
+<b>Threat:</b> Zero-Day<br>
+<b>Severity:</b> 8/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/">Read Full Article</a>
+
+
+<hr>
+
+<h2>Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</h2>
+
+<b>Threat:</b> Data Breach<br>
+<b>Severity:</b> 8/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">Read Full Article</a>
+
+
+<hr>
+
 <h2>In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 9/10<br>
 
 <p>Summary unavailable</p>
 
@@ -207,7 +231,7 @@
 <h2>CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</h2>
 
 <b>Threat:</b> Zero-Day<br>
-<b>Severity:</b> 9/10<br>
+<b>Severity:</b> 10/10<br>
 
 <p>Summary unavailable</p>
 
@@ -219,35 +243,11 @@
 <h2>Three Movable Type Vulnerabilities Exploited in Attacks</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 7/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/">Read Full Article</a>
-
-
-<hr>
-
-<h2>ScyllaDB Cloud Breach Exposes Customer Data and Source Code</h2>
-
-<b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 8/10<br>
 
 <p>Summary unavailable</p>
 
-<a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">Read Full Article</a>
-
-
-<hr>
-
-<h2>Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</h2>
-
-<b>Threat:</b> Malware<br>
-<b>Severity:</b> 2/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/">Read Full Article</a>
+<a href="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/">Read Full Article</a>
 
 
 <hr>
@@ -257,7 +257,7 @@
 <b>Threat:</b> Data Breach<br>
 <b>Severity:</b> 8/10<br>
 
-<p>A breach at Nelnet Servicing, the platform used by EdFinancial and the Oklahoma Student Loan Authority, exposed personal data of 2.5 million student‑loan borrowers. Discovered on August 17, 2022, the incident accessed names, addresses, emails, phone numbers and Social Security numbers, though financial details remained safe. Nelnet’s cybersecurity team secured the system, and a forensic investigation confirmed the unauthorized access, prompting notifications to affected loanees.</p>
+<p>Over 2.5 million student‑loan borrowers from EdFinancial and the Oklahoma Student Loan Authority were notified that their personal data—names, addresses, emails, phone numbers, and Social Security numbers—was accessed in a breach of Nelnet Servicing’s system. The breach, occurring between June 1 and July 22 2022 and discovered on August 17, prompted Nelnet’s cybersecurity team to secure the system and engage forensic investigators. Financial details were not compromised.</p>
 
 <a href="https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/">Read Full Article</a>
 
@@ -269,7 +269,7 @@
 <b>Threat:</b> Malware<br>
 <b>Severity:</b> 8/10<br>
 
-<p>Researchers identified a watering‑hole campaign likely run by China‑based APT TA423 (Red Ladon) that deployed the ScanBox JavaScript reconnaissance tool. Targeting Australian firms and offshore energy companies, the group used fake Australian news links from April to June 2022. ScanBox operates without installing malware, enabling keylogging via browsers. Proofpoint and PwC attribute the operation to TA423, linked to China’s MSS.</p>
+<p>Researchers identified a watering‑hole campaign from April‑June 2022 that likely involved China‑based APT TA423 (Red Ladon). The group used targeted messages linking to fake Australian news sites to deliver the JavaScript‑based ScanBox reconnaissance framework to Australian domestic firms and offshore energy companies in the South China Sea. ScanBox harvests data via browsers without installing malware, and TA423 is linked to China’s Ministry of State Security.</p>
 
 <a href="https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/">Read Full Article</a>
 
@@ -278,10 +278,10 @@
 
 <h2>Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms</h2>
 
-<b>Threat:</b> Nation State<br>
-<b>Severity:</b> 7/10<br>
+<b>Threat:</b> Ransomware<br>
+<b>Severity:</b> 9/10<br>
 
-<p>Over 130 companies, including Twilio and Cloudflare, fell victim to the 0ktapus phishing campaign that spoofed Okta’s multi‑factor authentication. Group‑IB reports 9,931 compromised accounts across 114 US firms and 68 other countries. Attackers first targeted telecom operators to harvest phone numbers, then sent SMS links to fake Okta login pages, stealing credentials and MFA codes, and the full impact remains unclear.</p>
+<p>Over 130 companies fell victim to the 0ktapus phishing campaign, which spoofed Okta MFA pages to steal credentials. The attackers sent SMS links mimicking Okta login screens, compromising 9,931 accounts, including Twilio and Cloudflare staff. Researchers say the group began by targeting telecoms to harvest phone numbers, then expanded to 114 US firms and 68 other countries.</p>
 
 <a href="https://threatpost.com/0ktapus-victimize-130-firms/180487/">Read Full Article</a>
 
@@ -291,9 +291,9 @@
 <h2>Ransomware Attacks are on the Rise</h2>
 
 <b>Threat:</b> Ransomware<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 7/10<br>
 
-<p>LockBit dominated July’s ransomware landscape with 62 attacks, outpacing the next two groups—Hiveleaks (27) and BlackBasta (24). Overall ransomware campaigns rose 47% to 198, though still below the spring peak of ~300. Hiveleaks and BlackBasta, both offshoots of the Conti gang, surged after U.S. pressure on Conti, suggesting the split is fueling the current resurgence.</p>
+<p>LockBit dominated July’s ransomware landscape, executing 62 attacks—over twice the combined total of the next two groups. Hiveleaks (27 attacks) and BlackBasta (24 attacks) surged, up 440% and 50% since June, respectively. Overall ransomware campaigns rose 47% to 198 in July, after a dip earlier. Both rising groups stem from Conti’s split, suggesting continued growth into August.</p>
 
 <a href="https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/">Read Full Article</a>
 
@@ -303,9 +303,9 @@
 <h2>Cybercriminals Are Selling Access to Chinese Surveillance Cameras</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 7/10<br>
+<b>Severity:</b> 8/10<br>
 
-<p>Research reveals over 80,000 Hikvision surveillance cameras remain unpatched against the critical CVE‑2021‑36260 command‑injection flaw. Despite a 9.8/10 severity rating, many devices run vulnerable firmware, with leaked credentials on Russian dark‑web forums. Experts blame systemic IoT weaknesses, default passwords, and lack of automatic updates. The firm is a security risk; APT41 may exploit to target organizations worldwide in the sector.</p>
+<p>Over 80,000 Hikvision surveillance cameras worldwide remain unpatched against the critical CVE‑2021‑36260 command‑injection flaw discovered last fall. Despite a 9.8‑rating severity, the vulnerability persists, with hackers trading leaked credentials on Russian dark‑web forums and state‑linked groups (APT41, APT10) poised to exploit it. Industry‑wide IoT update challenges and Hikvision’s poor security practices hinder remediation.</p>
 
 <a href="https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/">Read Full Article</a>
 
@@ -314,10 +314,10 @@
 
 <h2>Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California</h2>
 
-<b>Threat:</b> Vulnerability<br>
+<b>Threat:</b> Malware<br>
 <b>Severity:</b> 1/10<br>
 
-<p>Researchers demonstrated that an ESP32‑based software‑defined radio can decode and inject LTE signals, exposing vulnerabilities in cellular networks and prompting warnings from the FCC about unauthorized use. Meanwhile, the U.S. military announced a shift to USB‑C connectors for new equipment, citing faster data rates and interoperability, but raising concerns over supply‑chain security and the need for hardened, authenticated implementations.</p>
+<p>Recent cybersecurity coverage highlights three notable developments. Hackaday reports that hobbyist ESP32‑based software‑defined radios can now decode and inject LTE signals, raising concerns about unauthorized network access and prompting warnings from the FCC. The same outlet notes the U.S. military’s adoption of USB‑C connectors, sparking debates over supply‑chain security. Meanwhile, Berkeley’s AI research blog discusses new techniques for hardening intelligence systems against adversarial attacks and data poisoning.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html">Read Full Article</a>
 
@@ -327,9 +327,9 @@
 <h2>Anthropic’s 222 Cryptography Research Results</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 2/10<br>
+<b>Severity:</b> 1/10<br>
 
-<p>Anthropic quietly released a GitHub repo containing 222 cryptography research papers. While AI‑assisted theorem proving can cleanly formalize well‑defined math, most of the crypto work falls short: “public‑key from symmetric” schemes rely on impractically large keys and broken MACs; several applied notes feature quantum reductions slower than brute force, flawed NIST‑style proofs, constant‑time errors on Apple M2, and numerous undocumented omissions. The bulk release spreads impressive “proved in Lean” labels faster than the community can verify real‑world security.</p>
+<p>Anthropic quietly posted a GitHub repo containing 222 cryptography research papers, many of which claim “proved in Lean” results. While some pure‑math and complexity notes hold up, most applied claims crumble: public‑key schemes rely on impractically huge keys, quantum reductions are slower than brute force, password proofs fail after tens of thousands of logins, and Rust implementations leak secrets on Apple M2 silicon. The release highlights the gap between formal proofs and real‑world security judgments.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html">Read Full Article</a>
 
@@ -338,10 +338,10 @@
 
 <h2>Anthropic’s Offer to Fund Biology Research</h2>
 
-<b>Threat:</b> Malware<br>
+<b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 1/10<br>
 
-<p>Anthropic announced AI‑driven breakthroughs in biology, saying its Claude model mined papers and databases to produce hundreds of hypotheses. To test them, the firm offers up to $100 million in grants and Claude credits to academics. Critics warn this flips the traditional research model, making AI the principal investigator, reducing scientists to tools, and consolidating power in a single private AI.</p>
+<p>Anthropic’s AI, Claude, mined research papers and genomic data to generate hundreds of speculative biological hypotheses. To test them, the company is offering up to $100 million in cash and AI‑compute credits to academic labs. Critics argue this flips the traditional scientific model—making AI the chief investigator and researchers merely validators—potentially centralizing and privatizing future biotech discovery.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html">Read Full Article</a>
 
@@ -351,9 +351,9 @@
 <h2>Meta Spies on Muse Conversations</h2>
 
 <b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 9/10<br>
+<b>Severity:</b> 8/10<br>
 
-<p>Meta announced “Interests,” an optional connector that lets its Muse AI share users’ conversation‑derived interests with Instagram, Facebook, and other Meta apps for personalized content and ads. The feature defaults off for existing users but on for new ones. Meta claims it excludes sensitive data (e.g., religion, sexual orientation) and offers a visible, editable summary via Muse’s settings.</p>
+<p>Meta announced “Interests,” an optional connector that lets its Muse AI share users’ conversation‑derived tastes, hobbies and preferences with Instagram, Facebook and other apps for personalized content, ads, and shopping recommendations. The feature defaults off for existing users but on for new sign‑ups. Meta says it won’t include highly personal data (e.g., religion, sexual orientation) and users can view, edit, or delete the summary via Muse settings.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Read Full Article</a>
 
@@ -365,9 +365,33 @@
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 1/10<br>
 
-<p>The post is a light‑hearted blog entry that shares a two‑hour video of the Monterey Bay Aquarium’s squid tank, noting a quirky “ink explosion” moment at 42:59. Aside from the aquarium clip, the author hints at upcoming coverage of current cybersecurity stories they haven’t yet tackled, and references a brief “cyber‑sense” segment from The Mind Lab’s Frances Valintine on a Saturday‑morning chat show.</p>
+<p>The Monterey Bay Aquarium posted a two‑hour live squid‑tank feed, noted for an “ink explosion” at 42:59, and the author uses the video as a backdrop to discuss recent cybersecurity headlines. The post links to a “silly‑season” Saturday‑morning chat from The Mind Lab’s Frances Valintine, where brief cyber‑security insights are shared alongside the marine footage for tech enthusiasts and analysts.</p>
 
 <a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html">Read Full Article</a>
+
+
+<hr>
+
+<h2>Vodafone data breach exposes banking details of some UK customers</h2>
+
+<b>Threat:</b> Data Breach<br>
+<b>Severity:</b> 7/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">Read Full Article</a>
+
+
+<hr>
+
+<h2>Rogers warns of data breach impacting internet and TV customers</h2>
+
+<b>Threat:</b> Data Breach<br>
+<b>Severity:</b> 8/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/">Read Full Article</a>
 
 
 <hr>
@@ -386,7 +410,7 @@
 
 <h2>Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</h2>
 
-<b>Threat:</b> Zero-Day<br>
+<b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 9/10<br>
 
 <p>Summary unavailable</p>
@@ -398,7 +422,7 @@
 
 <h2>Kali Linux 2026.4 released with 5 new tools, GNOME 51</h2>
 
-<b>Threat:</b> Malware<br>
+<b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 1/10<br>
 
 <p>Summary unavailable</p>
@@ -408,26 +432,14 @@
 
 <hr>
 
-<h2>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</h2>
+<h2>Wireshark 5.0.1 Released, (Sun, Dec 27th)</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 8/10<br>
+<b>Severity:</b> 2/10<br>
 
-<p>Summary unavailable</p>
+<p>Wireshark 5.0.1, the latest stable version of the popular network‑analysis tool, patches 17 security flaws—including several high‑severity buffer‑overflow and remote‑code‑execution bugs—and resolves eight functional bugs. The updates improve protocol parsing, enhance stability on Windows and macOS, and tighten input validation, mitigating potential exploitation risks for analysts and developers who rely on the tool for packet inspection.</p>
 
-<a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">Read Full Article</a>
-
-
-<hr>
-
-<h2>Singapore healthcare data breach impacts 1.1 million people</h2>
-
-<b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 8/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/">Read Full Article</a>
+<a href="https://isc.sans.edu/diary/rss/33656">Read Full Article</a>
 
 
 <hr>
@@ -437,7 +449,7 @@
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 1/10<br>
 
-<p>Wireshark now offers “distribution statistics”: users can right‑click any field in the packet details pane, select “Distribution…”, and see statistical breakdowns (e.g., for the new frame.process.name field). In related news, Dr. Johannes Ullrich will step down as Director of the Internet Storm Center by year‑end, and senior handler Didier Stevens, who joined the ISC in 2015, thanks him for his service.</p>
+<p>Wireshark adds a distribution statistics feature, letting users right‑click any field in the packet details pane (e.g., frame.process.name) to view field‑value distributions. Meanwhile, Dr. Johannes Ullrich will step down as director of the Internet Storm Center by year‑end, prompting thanks from the global community. Former handler Didier Stevens, who recently joined in 2015, now today serves as senior ISC handler.</p>
 
 <a href="https://isc.sans.edu/diary/rss/33654">Read Full Article</a>
 
@@ -446,10 +458,10 @@
 
 <h2>Wireshark's Process Metadata Capture, (Wed, Dec 23rd)</h2>
 
-<b>Threat:</b> Malware<br>
-<b>Severity:</b> 3/10<br>
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 1/10<br>
 
-<p>Wireshark now captures process metadata for each packet—PID, TID, process name, and start time—across all supported operating systems. Users can view this data in the Frame details pane or add a “Process name” column to the packet list. The capture settings let you adjust how much metadata is recorded, offering three configurable options for granularity.</p>
+<p>Wireshark now captures process metadata for each packet, automatically recording the process ID, thread ID, name and start time on all supported OSes. Users can view this data in the Frame details pane and add a “Process name” column to the packet list. The capture settings let you select the level of metadata to record, with three configurable options.</p>
 
 <a href="https://isc.sans.edu/diary/rss/33650">Read Full Article</a>
 
@@ -458,10 +470,10 @@
 
 <h2>ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)</h2>
 
-<b>Threat:</b> Malware<br>
-<b>Severity:</b> 5/10<br>
+<b>Threat:</b> Vulnerability<br>
+<b>Severity:</b> 1/10<br>
 
-<p>Could you please provide the text of the cybersecurity news you’d like summarized?</p>
+<p>Could you please provide the text or a link to the cybersecurity news you’d like summarized? I’ll create a 60‑word summary once I have the content.</p>
 
 <a href="https://isc.sans.edu/diary/rss/33652">Read Full Article</a>
 
@@ -471,82 +483,70 @@
 <h2>1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 3/10<br>
+<b>Severity:</b> 4/10<br>
 
-<p>Belgium’s Commercial Court ordered Cloudflare, Google and Cisco to block illegal sports‑streaming sites on their public DNS resolvers. As a result, Cloudflare’s 1.1.1.1 will cease answering Belgian IPs from Jan 9 2027 (postponed from Jan 2). About 9.4 % of Belgian users rely on it, so IoT devices using 1.1.1.1 are impacted, though WARP and Zero Trust remain functional. Manufacturers say devices fall back to router‑provided DNS.</p>
+<p>From Jan 9 2027, a Brussels commercial court order forces Cloudflare’s public DNS (1.1.1.1) to stop answering Belgian IPs—part of a ruling that also targets Google and Cisco resolvers for facilitating illegal sports streams. About 9.4 % of Belgian users rely on Cloudflare, so IoT devices (lights, home battery) lose DNS, while WARP/Zero Trust stay functional. Manufacturers are confirming fallback resolvers, but admins must now re‑configure many devices.</p>
 
 <a href="https://isc.sans.edu/diary/rss/33648">Read Full Article</a>
 
 
 <hr>
 
-<h2>ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)</h2>
+<h2>10 Leading AI Coding Agents in 2027: Power Rankings</h2>
 
-<b>Threat:</b> Vulnerability<br>
+<b>Threat:</b> Malware<br>
 <b>Severity:</b> 1/10<br>
 
-<p>I’m happy to help summarize the article, but I need the text of the cybersecurity news you’d like summarized. Could you please paste the relevant content or provide a link to the article?</p>
+<p>Summary unavailable</p>
 
-<a href="https://isc.sans.edu/diary/rss/33646">Read Full Article</a>
+<a href="https://cybersecuritynews.com/ai-coding-agents/">Read Full Article</a>
 
 
 <hr>
 
-<h2>Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials</h2>
+<h2>New ZR Agent Malware Lets Hackers Spy on Screens and Remotely Control Windows PCs</h2>
 
 <b>Threat:</b> Malware<br>
 <b>Severity:</b> 8/10<br>
 
 <p>Summary unavailable</p>
 
-<a href="https://cybersecuritynews.com/hugging-face-ai-models-attacks/">Read Full Article</a>
+<a href="https://cybersecuritynews.com/new-zr-agent-malware/">Read Full Article</a>
 
 
 <hr>
 
-<h2>Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates</h2>
+<h2>Business VPN for Financial Services in 2027: 10 Power-Ranked</h2>
 
 <b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 6/10<br>
+<b>Severity:</b> 10/10<br>
 
 <p>Summary unavailable</p>
 
-<a href="https://cybersecuritynews.com/kali-linux-2026-4-release/">Read Full Article</a>
+<a href="https://cybersecuritynews.com/business-vpn-for-financial-services/">Read Full Article</a>
 
 
 <hr>
 
-<h2>Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions</h2>
-
-<b>Threat:</b> Data Breach<br>
-<b>Severity:</b> 7/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://cybersecuritynews.com/nexi-data-breach/">Read Full Article</a>
-
-
-<hr>
-
-<h2>Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi</h2>
-
-<b>Threat:</b> Vulnerability<br>
-<b>Severity:</b> 9/10<br>
-
-<p>Summary unavailable</p>
-
-<a href="https://cybersecuritynews.com/apple-tls-vulnerability/">Read Full Article</a>
-
-
-<hr>
-
-<h2>How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing</h2>
+<h2>Business VPN for Healthcare in 2027: Power Rankings</h2>
 
 <b>Threat:</b> Vulnerability<br>
 <b>Severity:</b> 1/10<br>
 
 <p>Summary unavailable</p>
 
-<a href="https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/">Read Full Article</a>
+<a href="https://cybersecuritynews.com/business-vpn-for-healthcare/">Read Full Article</a>
+
+
+<hr>
+
+<h2>10 Business VPNs Startups Should Rank in 2027</h2>
+
+<b>Threat:</b> Malware<br>
+<b>Severity:</b> 1/10<br>
+
+<p>Summary unavailable</p>
+
+<a href="https://cybersecuritynews.com/best-business-vpn-for-startups/">Read Full Article</a>
 
 </body></html>
