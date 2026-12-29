@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers
+Threat: Zero-Day | Severity: 9/10
+Halo disclosed limited exploitation of a critical zero‑day in its HaloPSA platform, dubbed Halo2Shell (no CVE). Unpatched self‑hosted instances were attacked, while hosted instances were patched and showed no compromise. The flaw grants admin API keys, password resets and SYSTEM‑level shell access. Huntress reported one organization impacted. Halo released IoCs and patches (v2.250.115, v2.264.9) and urged isolation and log collection.
+
+2. Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One
+Threat: Data Breach | Severity: 8/10
+Lantern, a nonprofit VPN, continued signing its Android APKs on its own download channel with a key exposed in a December breach. The developers left the key intentionally to avoid breaking updates for users who install from lantern.io or GitHub, since a new key would halt updates until a migration occurs. While Google Play uploads now use a fresh key, direct‑download APKs still carry the compromised certificate, though no evidence of malicious reuse has emerged.
+
+3. Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation
+Threat: Data Breach | Severity: 8/10
+Citrix says attackers exploited the known Apache Axis 1.4 flaw (CVE‑2026‑90436) to breach its cloud‑based Endpoint Management service, copying customer data. All credentials stored in the service—including AD, Entra ID, Wi‑Fi/VPN passwords, and Apple device tokens—are considered exposed, prompting Citrix to revoke access, rebuild servers and patch the component. Customers must rotate every credential, renew the APNs certificate with the same Apple ID, and follow seven remediation steps. The breach may expose usernames, emails, phone numbers, device locations, and various secret keys.
+
+4. PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution
+Threat: Vulnerability | Severity: 9/10
+PaperCut issued emergency patches (v26.0.8 for NG, v25.0.15 for MF) to fix seven flaws—two critical (CVE‑2026‑160619, CVE‑2026‑160620) that let attackers chain up to four vulnerabilities for remote code execution on internet‑exposed servers. All Windows, Linux and macOS NG/MF versions are affected. Administrators should apply the updates immediately, verify no compromise, and follow hardening steps; older 24.x releases are unsupported.
+
+5. What Happens When Security Teams Give AI a Goal Instead of a Task
+Threat: Zero-Day | Severity: 6/10
+A new AI‑driven cyber‑defense model lets bots execute end‑to‑end response missions without human hand‑offs. Engineers set goals and limits, then a bot builds and coordinates task agents to discover, detect, investigate and remediate threats—e.g., a zero‑day edge‑VPN exploit—across all internet‑facing hosts. The AI works continuously, only pausing for approvals on critical actions, keeping defenses in sync while attackers automate attacks.
+
+
+#cybersecurity #infosec #threatintel
