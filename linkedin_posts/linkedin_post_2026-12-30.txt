@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
+Threat: Vulnerability | Severity: 9/10
+CISA added four flaws – in Teclib GLPI, its plugins, CAREL boss supervisors and Nu.Validator – to its Known Exploited Vulnerabilities catalog, confirming active attacks. GLPI’s genericobject plugin (CVE‑2026‑52728) allows authenticated RCE, which can be chained with a high‑severity XSS bug (CVE‑2026‑46422) to hijack admin sessions. CAREL reported zero‑day exploitation of CVE‑2026‑149358, urging isolation and proper hardening.
+
+2. Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
+Threat: Data Breach | Severity: 9/10
+Apache Software Foundation discovered an intruder who accessed internal systems, backups and stored credentials via a public demo of its own identity‑management tool, Apache Syncope. The demo exposed admin credentials; a default connector allowed command execution, now catalogued as CVE‑2026‑149407. ASF removed the demo, closed the paths, reset credentials and warned projects. No source code or releases appear affected, though the breach’s scope and attacker remain unknown.
+
+3. Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
+Threat: Data Breach | Severity: 9/10
+Google disclosed that an unknown attacker used a compromised employee credential to breach a standalone cloud testing environment on Dec 24‑25, 2026, and exfiltrate code for Gemini 4 Hydrogen and Gemini 4 Carbon AI models. Google says the attacker’s access was blocked, no model tampering or data loss was found, and no insider or other model compromise occurred. The flaw’s details remain undisclosed; investigations with law enforcement are ongoing. (60 words)
+
+4. Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code
+Threat: Vulnerability | Severity: 4/10
+Anthropic announced it has stripped a module – called Umber Finch – from the Claude Desktop app and disabled code in its iOS and Android clients. The component was part of a “fraud‑prevention test” run on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15‑27, 2026, collecting data but not user chats. All data is being deleted after disclosures.
+
+5. QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough
+Threat: Vulnerability | Severity: 9/10
+German host netcup ordered customers to power‑cycle their virtual servers to apply a fix for a critical QEMU vulnerability (CVE‑2026‑137688). The use‑after‑free bug in vhost‑net lets a VM admin execute code on the host. Internal reboots don’t work; the provider will forcibly shut down non‑compliant servers after a 06:00 CET deadline and may act sooner if exploitation is detected. Red Hat rates the flaw 8.2 CVSS.
+
+
+#cybersecurity #infosec #threatintel
