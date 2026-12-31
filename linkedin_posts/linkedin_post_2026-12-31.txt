@@ -1,0 +1,24 @@
+Cybersecurity Intelligence Brief
+
+1. NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries
+Threat: Vulnerability | Severity: 9/10
+NIST has moved up the deprecation of the P‑256 and Ed25519 curves, banning their use for new signatures and key‑establishment after 31 Dec 2027—eight years earlier than planned. Existing signatures remain valid under “legacy” use. The new schedule also accelerates transition for all elliptic curves under 384 bits, while P‑384, P‑521, Ed448 and RSA ≥ 2048 stay allowed through 2028. A joint statement from NSA, CISA, NIST, ODNI and the National Cyber Director calls for immediate mitigation of DSA, deprecated Diffie‑Hellman groups and pairing‑based crypto, citing AI‑driven advances that could threaten current public‑key schemes.
+
+2. Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts
+Threat: Data Breach | Severity: 8/10
+Zoho disclosed that attackers socially engineered two employee work accounts, using one to copy customer‑record data. No passwords, tokens, or payment details were stolen, and no business data within Zoho’s applications were exposed. The breached information includes names, titles, emails, phone numbers, company details, subscription and invoice data, and sales‑support interaction records. Zoho has secured the accounts, is notifying affected customers, warns against fraudulent payment requests, and is investigating further.
+
+3. AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure
+Threat: Vulnerability | Severity: 8/10
+An AI‑driven “Numa” tool, likely operated by a Russian‑speaking actor, abused HaloPSA’s anonymous /api/Tickets endpoint on Dec 3 2026, creating “numa pentest/spoof/impersonation” tickets that falsely claimed “authorized assessment.” This activity pre‑dated the public reveal of Halo2Shell—a critical unauthenticated exploit (CVE‑2026‑160777, CVSS 9.3) that grants admin access. Halo later disclosed a related auth‑bypass bug in /api/kbarticle/vote (CVE‑2026‑160778, CVSS 9.2). The attacker’s logs, seized from IP 85.193.68.x, showed no evidence they knew about the Halo2Shell flaw.
+
+4. Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds
+Threat: Vulnerability | Severity: 10/10
+A mass exploitation campaign on Dec 24, 2026 scanned 9,337 Citrix NetScaler gateways in 69 countries for the patched CVE‑2026‑19490 authentication‑bypass (CVSS 9.3). SOCRadar found 98 vulnerable hosts; 94 yielded valid session cookies, and attackers seized sessions, planted payloads and generated a Russian report. Six gateways were later probed for root via CVE‑2026‑88771 (CVSS 9.5), but without success.
+
+5. Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls
+Threat: Vulnerability | Severity: 9/10
+UniFi issued updates fixing ten vulnerabilities in UniFi OS, including critical flaws that could expose data and bypass authentication. Researchers William Berthier, Rafael Cardoso Lino (Dague Offensive), @mrea‑st, Le Nguyen Khang, and bugbunny.ai disclosed the issues. Although no wild exploits are known, users should upgrade to the patched versions promptly to protect their systems.
+
+
+#cybersecurity #infosec #threatintel
